@@ -1,141 +1,54 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <title>Dima Damen, Professor of Computer Vision, University of Bristol</title>
-    <link href='https://fonts.googleapis.com/css?family=Vollkorn' rel='stylesheet' type='text/css'>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <script src="https://code.jquery.com/jquery-1.11.3.min.js"></script>
-        <script>
-      (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-      (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-      m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-      })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Dima Damen, Professor of Computer Vision, University of Bristol</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://fonts.googleapis.com/css2?family=Vollkorn:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <div class="page-container">
+    <header class="site-header">
+      <img class="profile-photo" src="Dima2019_s.jpg" alt="Dima Damen" />
+      <div class="header-info">
+        <h1>Dima Damen</h1>
+        <div class="subheading">
+          <p>
+            Professor of Computer Vision, School of Computer Science,<br/>
+            Lead of <a href="https://uob-mavi.github.io/">Machine Learning and Computer Vision Group</a>,
+            <a href="http://www.bristol.ac.uk">University of Bristol</a>
+          </p>
+          <p>Senior Staff Research Scientist, <a href="https://www.deepmind.com">Google DeepMind</a></p>
+        </div>
+        <div class="social-links">
+          <a class="social-pill social-pill--twitter" href="https://twitter.com/dimadamen" target="_blank" rel="noopener">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            <span>Follow @dimadamen</span>
+          </a>
+          <a class="social-pill social-pill--bluesky" href="https://bsky.app/profile/dimadamen.bsky.social" target="_blank" rel="noopener">
+            <svg width="15" height="14" viewBox="0 0 600 530" fill="currentColor" aria-hidden="true"><path d="M135.72 44.03C202.216 93.951 273.74 195.17 300 249.49c26.262-54.316 97.782-155.54 164.28-205.46C512.26 8.009 590-19.862 590 68.825c0 17.712-10.155 148.79-16.111 170.07-20.703 73.984-96.144 92.854-163.25 81.433 117.3 19.964 147.14 86.092 82.697 152.22-122.39 125.59-175.91-31.511-189.63-71.766-2.514-7.3797-3.6904-10.832-3.7077-7.8964-0.0174-2.9357-1.1937 0.51669-3.7077 7.8964-13.714 40.255-67.233 197.36-189.63 71.766-64.444-66.128-34.605-132.26 82.697-152.22-67.108 11.421-142.55-7.4491-163.25-81.433-5.9562-21.282-16.111-152.36-16.111-170.07 0-88.687 77.742-60.816 125.72-24.795z"/></svg>
+            <span>Follow @dimadamen.bsky.social on Bluesky</span>
+          </a>
+          <a class="social-pill social-pill--scholar" href="https://scholar.google.co.uk/citations?user=OxL9Wn8AAAAJ&hl=en" target="_blank" rel="noopener">
+            <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg>
+            <span>Google Scholar</span>
+          </a>
+        </div>
+      </div>
+    </header>
 
-      ga('create', 'UA-7551853-2', 'auto');
-      ga('send', 'pageview');
-            
-            // widgets script loading taken from Twitter
-window.twttr = (function (d, s, id) {
-    var js, fjs = d.getElementsByTagName(s)[0],
-        t = window.twttr || {};
-    if (d.getElementById(id)) return;
-    js = d.createElement(s);
-    js.id = id;
-    js.src = "https://platform.twitter.com/widgets.js";
-    fjs.parentNode.insertBefore(js, fjs);
-
-    t._e = [];
-    t.ready = function (f) {
-        t._e.push(f);
-    };
-
-    return t;
-}(document, "script", "twitter-wjs"));
-
-twttr.ready(function (twttr) {
-    twttr.events.bind("rendered", function (event) {
-        var widgetFrame = event.target;
-        var retweets = widgetFrame.contentDocument.querySelectorAll('div.timeline-Tweet--isRetweet');
-        retweets.forEach(function (node) {
-                if (node.parentNode && node.parentNode.style !== 'display: none;') { // (in)sanity check
-                    node.parentNode.style = 'display: none;' // hide entire parent li tag
-                }
-        })
-    });
-});
-
-    </script>
-    <style>
-      body {
-      font-family: 'Vollkorn', sans-serif;
-      }
-
-      .subheading {
-      font-size: 120%;
-      }
-
-      h2 {
-      clear: left;
-      margin-top: 1em;
-      }
-      
-      h3 {
-      clear: left;
-      margin-top: 1em;
-      }
-      
-      img {
-      float: left;
-      height: 12em;
-      margin-right: 1em;
-      margin-bottom: 3em;
-      }
-        
-      p {
-      margin: 0.5em;
-      }
-
-      nav {
-      margin-top: 3em;
-      margin-bottom: 1em;
-      }
-        
-        a:visited {color:#006633}
-        a:link {color:#006633}
-        a:hover {color: #FF0000}
-        
-        h1,h2,h3{
-            color:#006633
-        }
-
-    </style>
-  </head>
-  
-  <body>
-   <table cellspacing="0"><tr><td>
-    <h1>Dima Damen</h1>
-    <div class="subheading">
-      <img src="Dima2019_s.jpg"/>
-      Professor of Computer Vision, 
-      School of Computer Science,<br/>
-      Lead of <a href="https://uob-mavi.github.io/">Machine Learning and Computer Vision Group</a>,
-      <a href="http://www.bristol.ac.uk">University of Bristol</a><br/>
-        <br/>
-      Senior Staff Research Scientist, <a href="https://www.deepmind.com">Google DeepMind</a>
-    
-        
-        <p>
-                            <a class="twitter-follow-button" href="https://twitter.com/dimadamen?ref_src=twsrc%5Etfw%20-filter%3Aretweets%20-filter%3Amentions" data-size="large">
-                                Follow @dimadamen</a> <br/>
-            <a href="https://bsky.app/profile/dimadamen.bsky.social" target="_blank" style="
-    display: inline-block;
-    padding: 7px 7px;
-    background-color: #0077ff; /* Bluesky blue */
-    color: white;
-    text-decoration: none;
-    border-radius: 15px;
-    font-family: sans-serif;
-    font-size: 12px;
-    font-weight: bold;
-">
-    Follow @dimadamen.bsky.social on Bluesky
-</a>    
-</p>
-        
-    </div>
-        
-    <nav>
-      Jump to: 
-      <a href="index.html#Projects">Research</a> |
-      <a href="publications.html">Publications</a> |
-      <a href="about.html">Bio&amp;Group</a> |
-      <a href="code.html">Datasets and code</a> |
-      <a href="talks.html">Talks</a> |
-      <a href="teaching.html">Teaching</a> |
+    <nav class="site-nav" aria-label="Main navigation">
+      <a class="active" aria-current="page" href="index.html#Projects">Research</a>
+      <a href="publications.html">Publications</a>
+      <a href="about.html">Bio&amp;Group</a>
+      <a href="code.html">Datasets and code</a>
+      <a href="talks.html">Talks</a>
+      <a href="teaching.html">Teaching</a>
       <a href="contact.html">Contact</a>
     </nav>
-        </td></tr><tr><td>
-        <div>
+
+    <div>
         
             <!-- ECCV 2026 Summary Block -->
 
@@ -357,11 +270,12 @@ twttr.ready(function (twttr) {
 
     </div>
 </div> -->
-        </div>
-       <div style="height: 240px; overflow: auto">
-           
-       <h2 id="news">News</h2>
-           <p>June 2026: <a href="https://www.bristol.ac.uk/jobs/find/details/?jobId=389618&jobTitle=Senior%20Research%20Associate%20in%20Multimodal%20Learning"><strike>Postdoc position open in my group - DL 8 July</strike></a></p>
+    </div>
+
+    <section aria-labelledby="news">
+      <h2 id="news">News</h2>
+      <div class="news-box">
+           <p>June 2026: <a href="https://www.bristol.ac.uk/jobs/find/details/?jobId=389618&jobTitle=Senior%20Research%20Associate%20in%20Multimodal%20Learning"><s>Postdoc position open in my group - DL 8 July</s></a></p>
            <p>June 2026: Four papers accepted at ECCV - Preprints coming out soon</p>
            <p>June 2026: Our paper and model <a href="https://ahmaddarkhalil.github.io/HOI-DETR/">HOI-DETR is public now. Check webpage</a></p>
            <p>Mar 2026: Three papers accepted at CVPR - <a href="publications.html">added to publications and below</a></p>
@@ -397,7 +311,7 @@ twttr.ready(function (twttr) {
                 <p>Jan 2023: <a href="http://epic-kitchens.github.io/epic-sounds/">EPIC-SOUNDS dataset publicly available</a></p>
                 <p>Oct 2022: Our paper ConTra accepted as an oral at ACCV 2022</p>
                 <p>Sep 2022: VISOR and EgoClip papers accepted at NeurIPS 2022</p>
-                <p><strike>Sep 2022: Up to 3 open PhD positions for 2022/2023 in my group</strike> [applications closed] </p>
+                <p><s>Sep 2022: Up to 3 open PhD positions for 2022/2023 in my group</s> [applications closed] </p>
                 <p>Aug 2022: Released <a href="https://epic-kitchens.github.io/VISOR/">VISOR Benchmark: Video Segmentations and Object Relations</a>. Watch the <a href="https://youtu.be/yGodQAbYW_E">Trailer</a></p>
                 <p>June 2022: ran the Joint 10th EPIC Workshop and 1st Ego4D workshop alongside CVPR 2022 in New Orleans</p>
                 <p>Mar 2022: Two papers accepted at CVPR 2022.</p>
@@ -485,7 +399,7 @@ twttr.ready(function (twttr) {
       <p>Oct 2017: Well-attended <a href="https://www.epic-workshop.org/EPIC_ICCV17/">Second Int. Egocentric Perception Interaction and Computing (EPIC) workshop alongside ICCV in Venice</a></p>
       <p>Oct 2017: Our paper "Trespassing the Boundaries: Labeling Temporal Bounds for Object Interactions in Egocentric Video" was presented in ICCV - <a href="./Trespass/">details</a></p>
       <p>Oct 2017: Our paper "Recurrent Assistance: Cross-Dataset Training of LSTMs on Kitchen Tasks" was presented at ACVR - <a href="./LSTMT/acvr2017.pdf">pdf</a></p>
-      <p>Sep 2017: Unit details for the <font color="red"><b>new</b></font> Applied Deep Learning M level unit</p>
+      <p>Sep 2017: Unit details for the <span class="badge-new">new</span> Applied Deep Learning M level unit</p>
       <p>Sep 2017: Serving as associate editor for Pattern Recognition</p>
       <p>Aug 2017: Happy to be working as a consultant with Bristol's Cookpad on developing their Computer Vision and Machine Learning agenda</p>
               <p>Apr 2017: <a href="http://cvss.blogs.lincoln.ac.uk/programme/">6 July - Lincoln, BMVA summer school, will be giving a tutorial on Egocentric Vision</a></p>
@@ -537,559 +451,1056 @@ twttr.ready(function (twttr) {
       <p>Aug 2013: Outstanding Reviewer award at IEEE AVSS 2013.</p>
       <p>June 2013: Outstanding Reviewer award at IEEE CVPR 2013.</p>
       <p>May 2013: New bug-fixed version (v1.1) of our Multi-Object Detector (MOD) code is now available <a href="MultiObjDetector.htm">online</a></p>
-        </div></td></tr></table>
+      </div>
+    </section>
 
-    <a name="Projects"><h2>Research Projects</h2></a>
-      
-    <h3><a href="https://rhodriguerrier.github.io/CEFFYL/">CEFFYL: Modelling Deformable Object Shape for Improved Point Tracking</a></h3>
-      
-            <table><tr><td width="40%">  <a href="https://rhodriguerrier.github.io/CEFFYL/">
-          <video autoplay muted loop width="100%">
+    <section aria-labelledby="Projects">
+      <h2 id="Projects">Research Projects</h2>
+
+      <div class="projects-list">
+<article class="project-card">
+  <h3 class="project-title"><a href="https://rhodriguerrier.github.io/CEFFYL/">CEFFYL: Modelling Deformable Object Shape for Improved Point Tracking</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://rhodriguerrier.github.io/CEFFYL/">
+          <video autoplay muted loop playsinline>
           <source src="videos/CEFFYL.mp4" type="video/mp4">
               </video>
-          </a></td><td valign="top">
-    <p>R Guerrier, A Darkhalil, A W Harley, <u>D Damen</u> (2026). CEFFYL: Modelling Deformable Object Shape for Improved Point Tracking. <a href="https://arxiv.org/abs/2612.11240">ArXiv</a> | <a href="https://rhodriguerrier.github.io/CEFFYL/">Project Webpage</a> | <a href="https://github.com/rhodriguerrier/CEFFYL">Code</a> | <a href="https://huggingface.co/rhodriguerrier/CEFFYL">HuggingFace</a></p>
-              </td></tr></table> 
-      
-    <h3><a href="https://prajwalgatti.github.io/manners/">More Than One Way to Crack an Egg: Manner-Conditioned Egocentric Video Generation of Everyday Actions</a></h3>
-      
-            <table><tr><td width="40%">  <a href="https://prajwalgatti.github.io/manners/">
-          <video autoplay muted loop width="100%">
+          </a>
+    </div>
+    <div class="project-details">
+      <p>R Guerrier, A Darkhalil, A W Harley, <u>D Damen</u> (2026). CEFFYL: Modelling Deformable Object Shape for Improved Point Tracking. <a href="https://arxiv.org/abs/2612.11240">ArXiv</a> | <a href="https://rhodriguerrier.github.io/CEFFYL/">Project Webpage</a> | <a href="https://github.com/rhodriguerrier/CEFFYL">Code</a> | <a href="https://huggingface.co/rhodriguerrier/CEFFYL">HuggingFace</a></p>
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="https://prajwalgatti.github.io/manners/">More Than One Way to Crack an Egg: Manner-Conditioned Egocentric Video Generation of Everyday Actions</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://prajwalgatti.github.io/manners/">
+          <video autoplay muted loop playsinline>
           <source src="https://prajwalgatti.github.io/manners/clips/open_break-egg_m3_h07t651p5_ours1.mp4" type="video/mp4">
               </video>
-          </a></td><td valign="top">
-    <p>P Gatti, S Jenni, F Caba Heilbron, <u>D Damen</u> (2026). More Than One Way to Crack an Egg: Manner-Conditioned Egocentric Video Generation of Everyday Actions. <a href="https://arxiv.org/abs/2612.05906">ArXiv</a> | <a href="https://prajwalgatti.github.io/manners/">Project Webpage</a> | <a href="https://github.com/prajwalgatti/manners">Code and Data</a> | <a href="https://youtu.be/WDEiCT-W0bE">Video</a></p>
-              </td></tr></table> 
-      
-      <h3><a href="https://masashi-hatano.github.io/prime-and-reach/">Prime and Reach</a></h3>
-      <table><tr><td width="20%">  <a href="https://masashi-hatano.github.io/prime-and-reach/">
-          <img src="P&R.png" width=100%/>
-          </a></td><td valign="top">
-    <p>M Hatano*, S Sinha*, J Chalk, W Li, H Saito, <u>D Damen</u> (2027). Prime and Reach: Synthesising Body Motion for Gaze-Primed Object Reach. International Conference on 3D Vision (3DV). <a href="https://arxiv.org/abs/2512.16456">ArXiv</a> | <a href="https://masashi-hatano.github.io/prime-and-reach/">Website</a> | <a href="https://github.com/masashi-hatano/prime-and-reach">Dataset</a></p>
-              </td></tr></table>
-      
-    <h3><a href="https://jacobchalk.github.io/Whareformer/">Whareformer: Learning to Track What is Where in Long Egocentric Videos</a></h3>
-      
-            <table><tr><td width="40%">  <a href="https://jacobchalk.github.io/Whareformer/">
-          <video autoplay muted loop width="100%">
+          </a>
+    </div>
+    <div class="project-details">
+      <p>P Gatti, S Jenni, F Caba Heilbron, <u>D Damen</u> (2026). More Than One Way to Crack an Egg: Manner-Conditioned Egocentric Video Generation of Everyday Actions. <a href="https://arxiv.org/abs/2612.05906">ArXiv</a> | <a href="https://prajwalgatti.github.io/manners/">Project Webpage</a> | <a href="https://github.com/prajwalgatti/manners">Code and Data</a> | <a href="https://youtu.be/WDEiCT-W0bE">Video</a></p>
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="https://masashi-hatano.github.io/prime-and-reach/">Prime and Reach</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://masashi-hatano.github.io/prime-and-reach/">
+          <img src="P&R.png"/>
+          </a>
+    </div>
+    <div class="project-details">
+      <p>M Hatano*, S Sinha*, J Chalk, W Li, H Saito, <u>D Damen</u> (2027). Prime and Reach: Synthesising Body Motion for Gaze-Primed Object Reach. International Conference on 3D Vision (3DV). <a href="https://arxiv.org/abs/2512.16456">ArXiv</a> | <a href="https://masashi-hatano.github.io/prime-and-reach/">Website</a> | <a href="https://github.com/masashi-hatano/prime-and-reach">Dataset</a></p>
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="https://jacobchalk.github.io/Whareformer/">Whareformer: Learning to Track What is Where in Long Egocentric Videos</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://jacobchalk.github.io/Whareformer/">
+          <video autoplay muted loop playsinline>
           <source src="videos/Whareformer.mp4" type="video/mp4">
               </video>
-          </a></td><td valign="top">
-    <p>J Chalk, S Sinha, <u>D Damen</u>, Y Kalantidis, D Larlus (2026). Whareformer: Learning to Track What is Where in Long Egocentric Videos. European Conference on Computer Vision (ECCV). <a href="https://arxiv.org/abs/2607.08537">ArXiv</a> | <a href="https://jacobchalk.github.io/Whareformer/">Project Webpage</a> | <a href="https://github.com/JacobChalk/Whareformer">Code and Data</a> | <a href="https://youtu.be/etwyv1mEuAI?si=qsaINX8bzadNPdJ8">Demo Video</a></p>
-              </td></tr></table> 
-      
-      <h3><a href="https://sid2697.github.io/epic-contact/">EPIC-Contact (Dataset) and HOPformer (Method)</a></h3>
-      
-      <table><tr><td width="40%">  <a href="https://sid2697.github.io/epic-contact/">
-          <video autoplay muted loop width="100%">
+          </a>
+    </div>
+    <div class="project-details">
+      <p>J Chalk, S Sinha, <u>D Damen</u>, Y Kalantidis, D Larlus (2026). Whareformer: Learning to Track What is Where in Long Egocentric Videos. European Conference on Computer Vision (ECCV). <a href="https://arxiv.org/abs/2607.08537">ArXiv</a> | <a href="https://jacobchalk.github.io/Whareformer/">Project Webpage</a> | <a href="https://github.com/JacobChalk/Whareformer">Code and Data</a> | <a href="https://youtu.be/etwyv1mEuAI?si=qsaINX8bzadNPdJ8">Demo Video</a></p>
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="https://sid2697.github.io/epic-contact/">EPIC-Contact (Dataset) and HOPformer (Method)</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://sid2697.github.io/epic-contact/">
+          <video autoplay muted loop playsinline>
           <source src="videos/epic-contact.mp4" type="video/mp4">
               </video>
-          </a></td><td valign="top">
-    <p>S Bansal, Z Zhu, S Tripathi, J Zhao, M J Black, <u>D Damen</u> (2026). Towards in-the-wild Egocentric 3D Hand-Object Pose Estimation. European Conference on Computer Vision (ECCV). <a href="https://arxiv.org/abs/2606.30598">ArXiv</a> | <a href="https://sid2697.github.io/epic-contact/">Project Webpage</a> | <a href="https://sid2697.github.io/epic-contact/index.html#explorer">Explore EPIC-Contact Dataset</a> | <a href="https://huggingface.co/datasets/Sid2697/epic-contact">Download EPIC-Contact Dataset</a> | <a href="https://github.com/Sid2697/HOPformer">HOPformer Code and Model Checkpoint</a></p>
-              </td></tr></table> 
-      
-                     <h3><a href="https://prajwalgatti.github.io/gen2balance/">Gen2Balance</a></h3>
-      <table><tr><td width="50%">  <a href="https://prajwalgatti.github.io/gen2balance/">
-          <video autoplay muted loop width="100%">
+          </a>
+    </div>
+    <div class="project-details">
+      <p>S Bansal, Z Zhu, S Tripathi, J Zhao, M J Black, <u>D Damen</u> (2026). Towards in-the-wild Egocentric 3D Hand-Object Pose Estimation. European Conference on Computer Vision (ECCV). <a href="https://arxiv.org/abs/2606.30598">ArXiv</a> | <a href="https://sid2697.github.io/epic-contact/">Project Webpage</a> | <a href="https://sid2697.github.io/epic-contact/index.html#explorer">Explore EPIC-Contact Dataset</a> | <a href="https://huggingface.co/datasets/Sid2697/epic-contact">Download EPIC-Contact Dataset</a> | <a href="https://github.com/Sid2697/HOPformer">HOPformer Code and Model Checkpoint</a></p>
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="https://prajwalgatti.github.io/gen2balance/">Gen2Balance</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://prajwalgatti.github.io/gen2balance/">
+          <video autoplay muted loop playsinline>
           <source src="videos/Gen2Balance.mp4" type="video/mp4">
               </video>
-          </a></td><td valign="top">
-    <p>P Gatti, S Jenni, F Caba Heilbron, <u>D Damen</u> (2026). Gen2Balance: Generative Balancing for Long-Tailed Video Action Recognition. European Conference on Computer Vision (ECCV). <a href="https://arxiv.org/abs/2606.22416">ArXiv</a> | <a href="https://prajwalgatti.github.io/gen2balance/">Project Webpage</a> | <a href="https://github.com/prajwalgatti/gen2balance">Code and Model Checkpoint</a></p>
-              </td></tr></table>   
-      
-                  <h3><a href="https://ahmaddarkhalil.github.io/HOI-DETR/">HOI-DETR</a></h3>
-      <table><tr><td width="50%">  <a href="https://ahmaddarkhalil.github.io/HOI-DETR/">
-          <video autoplay muted loop width="100%">
+          </a>
+    </div>
+    <div class="project-details">
+      <p>P Gatti, S Jenni, F Caba Heilbron, <u>D Damen</u> (2026). Gen2Balance: Generative Balancing for Long-Tailed Video Action Recognition. European Conference on Computer Vision (ECCV). <a href="https://arxiv.org/abs/2606.22416">ArXiv</a> | <a href="https://prajwalgatti.github.io/gen2balance/">Project Webpage</a> | <a href="https://github.com/prajwalgatti/gen2balance">Code and Model Checkpoint</a></p>
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="https://ahmaddarkhalil.github.io/HOI-DETR/">HOI-DETR</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://ahmaddarkhalil.github.io/HOI-DETR/">
+          <video autoplay muted loop playsinline>
           <source src="videos/YT-HOI-DETR.mp4" type="video/mp4">
               </video>
-          </a></td><td valign="top">
-    <p>A Darkhalil, <u>D Damen</u>, D Fouhey (2026). Improving and Evaluating Hand-Object Interaction Detection. <a href="https://arxiv.org/abs/2606.17384">ArXiv</a> | <a href="https://ahmaddarkhalil.github.io/HOI-DETR/">Project Webpage</a> | <a href="https://huggingface.co/spaces/ahmaddarkhalil/hoi-detr-demo">HuggingFace Demo</a> | <a href="https://github.com/AhmadDarKhalil/HOI-DETR">Code and Model Checkpoint</a></p>
-              </td></tr></table>
-      
-            <h3><a href="https://sites.google.com/view/seeing-without-pixels">Seeing without Pixels</a></h3>
-      <table><tr><td width="30%">  <a href="https://sites.google.com/view/seeing-without-pixels">
-          <img src="Seeing-without-Pixels.gif" width=100%/>
-          </a></td><td valign="top">
-    <p>Z Xue, K Grauman, D Damen, A Zisserman, T Han (2026). Seeing Without Pixels: Perception from Camera Trajectories. IEEE/CVF Computer Vision and Pattern Recognition (CVPR) <a href="https://arxiv.org/abs/2511.21681">ArXiv</a> | <a href="https://sites.google.com/view/seeing-without-pixels">Project Webpage</a></p>
-              </td></tr></table>
-      
-            <h3><a href="https://arxiv.org/pdf/2512.04085">Unique Lives, Shared World</a></h3>
-      <table><tr><td width="20%">  <a href="https://arxiv.org/pdf/2512.04085">
-          <img src="Single-Life.png" width=100%/>
-          </a></td><td valign="top">
-    <p>T Han*, S Ebrahimi*, D Gokay, L Y Ku, M Ovsjanikov, I Babukova, D Zoran, V Patraucean, J Carreira, A Zisserman, D Damen (2026). Unique Lives, Shared World: Learning from Single-Life Videos. IEEE/CVF Computer Vision and Pattern Recognition (CVPR) <a href="https://arxiv.org/abs/2512.04085">ArXiv</a></p>
-              </td></tr></table>
-      
-            <h3><a href="https://davidpujol.github.io/beyond-vmr/">Beyond Caption-Based Queries for Video Moment Retrieval
-</a></h3>
-      <table><tr><td width="40%">  <a href="https://davidpujol.github.io/beyond-vmr/">
-          <img src="Beyond-Caption.png" width=100%/>
-          </a></td><td valign="top">
-    <p>D Pujol-Perich, A Calpes, D Damen, S Escalera, M Wray (2026). Beyond Caption-Based Queries for Video Moment Retrieval. IEEE/CVF Computer Vision and Pattern Recognition (CVPR) | <a href="https://arxiv.org/abs/2603.02363">ArXiv (Camera Ready)</a> | <a href="https://davidpujol.github.io/beyond-vmr/">Webpage</a></p>
-              </td></tr></table>
-      
-                      <h3><a href="https://zhifanzhu.github.io/ego-nbody/">The N-Body Problem</a></h3>
-      <table><tr><td width="30%">  <a href="https://zhifanzhu.github.io/ego-nbody/">
-          <video autoplay muted loop width="100%">
+          </a>
+    </div>
+    <div class="project-details">
+      <p>A Darkhalil, <u>D Damen</u>, D Fouhey (2026). Improving and Evaluating Hand-Object Interaction Detection. <a href="https://arxiv.org/abs/2606.17384">ArXiv</a> | <a href="https://ahmaddarkhalil.github.io/HOI-DETR/">Project Webpage</a> | <a href="https://huggingface.co/spaces/ahmaddarkhalil/hoi-detr-demo">HuggingFace Demo</a> | <a href="https://github.com/AhmadDarKhalil/HOI-DETR">Code and Model Checkpoint</a></p>
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="https://sites.google.com/view/seeing-without-pixels">Seeing without Pixels</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://sites.google.com/view/seeing-without-pixels">
+          <img src="Seeing-without-Pixels.gif"/>
+          </a>
+    </div>
+    <div class="project-details">
+      <p>Z Xue, K Grauman, D Damen, A Zisserman, T Han (2026). Seeing Without Pixels: Perception from Camera Trajectories. IEEE/CVF Computer Vision and Pattern Recognition (CVPR) <a href="https://arxiv.org/abs/2511.21681">ArXiv</a> | <a href="https://sites.google.com/view/seeing-without-pixels">Project Webpage</a></p>
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="https://arxiv.org/pdf/2512.04085">Unique Lives, Shared World</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://arxiv.org/pdf/2512.04085">
+          <img src="Single-Life.png"/>
+          </a>
+    </div>
+    <div class="project-details">
+      <p>T Han*, S Ebrahimi*, D Gokay, L Y Ku, M Ovsjanikov, I Babukova, D Zoran, V Patraucean, J Carreira, A Zisserman, D Damen (2026). Unique Lives, Shared World: Learning from Single-Life Videos. IEEE/CVF Computer Vision and Pattern Recognition (CVPR) <a href="https://arxiv.org/abs/2512.04085">ArXiv</a></p>
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="https://davidpujol.github.io/beyond-vmr/">Beyond Caption-Based Queries for Video Moment Retrieval </a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://davidpujol.github.io/beyond-vmr/">
+          <img src="Beyond-Caption.png"/>
+          </a>
+    </div>
+    <div class="project-details">
+      <p>D Pujol-Perich, A Calpes, D Damen, S Escalera, M Wray (2026). Beyond Caption-Based Queries for Video Moment Retrieval. IEEE/CVF Computer Vision and Pattern Recognition (CVPR) | <a href="https://arxiv.org/abs/2603.02363">ArXiv (Camera Ready)</a> | <a href="https://davidpujol.github.io/beyond-vmr/">Webpage</a></p>
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="https://zhifanzhu.github.io/ego-nbody/">The N-Body Problem</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://zhifanzhu.github.io/ego-nbody/">
+          <video autoplay muted loop playsinline>
           <source src="N-Body-small.mp4" type="video/mp4">
               </video>
-          </a></td><td valign="top">
-    <p>Z Zhu, Y Huang, Y Sato, D Damen (2026). The N-Body Problem: Parallel Execution from Single-Person Egocentric Video. European Conference on Computer Vision Workshops (ECCVW). <a href="https://arxiv.org/abs/2512.11393">ArXiv</a> | <a href="https://zhifanzhu.github.io/ego-nbody/">Webpage</a></p>
-              </td></tr></table>
-      
-                <h3><a href="https://rhodriguerrier.github.io/PointSt3R/">PointSt3R</a></h3>
-      <table><tr><td width="50%">  <a href="https://rhodriguerrier.github.io/PointSt3R/"><video autoplay muted loop width="100%">
+          </a>
+    </div>
+    <div class="project-details">
+      <p>Z Zhu, Y Huang, Y Sato, D Damen (2026). The N-Body Problem: Parallel Execution from Single-Person Egocentric Video. European Conference on Computer Vision Workshops (ECCVW). <a href="https://arxiv.org/abs/2512.11393">ArXiv</a> | <a href="https://zhifanzhu.github.io/ego-nbody/">Webpage</a></p>
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="https://rhodriguerrier.github.io/PointSt3R/">PointSt3R</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://rhodriguerrier.github.io/PointSt3R/"><video autoplay muted loop playsinline>
           <source src="https://rhodriguerrier.github.io/PointSt3R/static/videos/demo.mp4" type="video/mp4">
-              </video></a></td><td valign="top">
-    <p>R Guerrier, A W Harley, D Damen (2026). PointSt3R: Point Tracking through 3D Grounded Correspondence. IEEE/CVF Winter Conference on Applications of Computer Vision (WACV). <a href="https://arxiv.org/abs/2510.26443">ArXiv</a> | <a href="https://rhodriguerrier.github.io/PointSt3R/">Webpage</a> | <a href="https://github.com/rhodriguerrier/PointSt3R">Code and Benchmark</a></p>
-              </td></tr></table>
-      
-             <h3><a href="https://hd-epic.github.io">HD-EPIC</a></h3>
-      <table><tr><td width="50%">  <a href="https://hd-epic.github.io"><img src="https://hd-epic.github.io/assets/img/opening_loop_cropped.gif" width=100%/></a></td><td valign="top">
-    <p>T Perrett, A Darkhalil, S Sinha, O Emara, S Pollard, K Parida, K Liu, P Gatti, S Bansal, K Flanagan, J Chalk, Z Zhu, R Guerrier, F Abdelazim, B Zhu, D Moltisanti, M Wray, H Doughty, D Damen (2025). HD-EPIC: A Highly-Detailed Egocentric Video Dataset. IEEE/CVF Computer Vision and Pattern Recognition (CVPR) <a href="https://arxiv.org/abs/2502.04144">ArXiv</a> | <a href="https://hd-epic.github.io">Webpage</a> | <a href="https://hd-epic.github.io/index#download">Dataset</a> | <a href="https://github.com/hd-epic/hd-epic-annotations">Annotations</a> | <a href="https://hd-epic.github.io/demo.html">Explore Dataset</a> | <a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Perrett_HD-EPIC_A_Highly-Detailed_Egocentric_Video_Dataset_CVPR_2025_paper.pdf">CVF</a></p>
-              </td></tr></table>   
-      
-      <h3><a href="https://sites.google.com/view/orthogonal-optimizers/">Learning from Streaming Video with Orthogonal Gradients</a></h3>
-      <table><tr><td width="30%">  <a href="https://sites.google.com/view/orthogonal-optimizers/"><img src="./grad.png" width=100%/></a></td><td valign="top">
-    <p>T Han, D Gokay, J Heyward, C Zhang,
+              </video></a>
+    </div>
+    <div class="project-details">
+      <p>R Guerrier, A W Harley, D Damen (2026). PointSt3R: Point Tracking through 3D Grounded Correspondence. IEEE/CVF Winter Conference on Applications of Computer Vision (WACV). <a href="https://arxiv.org/abs/2510.26443">ArXiv</a> | <a href="https://rhodriguerrier.github.io/PointSt3R/">Webpage</a> | <a href="https://github.com/rhodriguerrier/PointSt3R">Code and Benchmark</a></p>
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="https://hd-epic.github.io">HD-EPIC</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://hd-epic.github.io"><img src="https://hd-epic.github.io/assets/img/opening_loop_cropped.gif"/></a>
+    </div>
+    <div class="project-details">
+      <p>T Perrett, A Darkhalil, S Sinha, O Emara, S Pollard, K Parida, K Liu, P Gatti, S Bansal, K Flanagan, J Chalk, Z Zhu, R Guerrier, F Abdelazim, B Zhu, D Moltisanti, M Wray, H Doughty, D Damen (2025). HD-EPIC: A Highly-Detailed Egocentric Video Dataset. IEEE/CVF Computer Vision and Pattern Recognition (CVPR) <a href="https://arxiv.org/abs/2502.04144">ArXiv</a> | <a href="https://hd-epic.github.io">Webpage</a> | <a href="https://hd-epic.github.io/index#download">Dataset</a> | <a href="https://github.com/hd-epic/hd-epic-annotations">Annotations</a> | <a href="https://hd-epic.github.io/demo.html">Explore Dataset</a> | <a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Perrett_HD-EPIC_A_Highly-Detailed_Egocentric_Video_Dataset_CVPR_2025_paper.pdf">CVF</a></p>
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="https://sites.google.com/view/orthogonal-optimizers/">Learning from Streaming Video with Orthogonal Gradients</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://sites.google.com/view/orthogonal-optimizers/"><img src="./grad.png"/></a>
+    </div>
+    <div class="project-details">
+      <p>T Han, D Gokay, J Heyward, C Zhang,
 D Zoran, V Patraucean, J Carreira, <u>D Damen</u>, A Zisserman (2025). Learning from Streaming Video with Orthogonal Gradients. IEEE/CVF Computer Vision and Pattern Recognition (CVPR) <a href="https://arxiv.org/abs/2504.01961">ArXiv</a> | <a href="https://sites.google.com/view/orthogonal-optimizers/">Webpage and Code</a> | <a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Han_Learning_from_Streaming_Video_with_Orthogonal_Gradients_CVPR_2025_paper.pdf">CVF</a></p>
-              </td></tr></table>   
-      
-          <h3><a href="https://ahmaddarkhalil.github.io/EgoPoints/">EgoPoints</a></h3>
-      <table><tr><td width="60%">  <a href="https://ahmaddarkhalil.github.io/EgoPoints/"><video autoplay muted loop width="100%">
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="https://ahmaddarkhalil.github.io/EgoPoints/">EgoPoints</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://ahmaddarkhalil.github.io/EgoPoints/"><video autoplay muted loop playsinline>
           <source src="https://ahmaddarkhalil.github.io/EgoPoints/static/videos/davis_vs_cotracker/cotracker3/loading_vs_P10_04_start_128680_end_128946_compressed.mp4" type="video/mp4">
-              </video></a></td><td valign="top">
-    <p>A Darkhalil, R Guerrier, A W Harley, D Damen (2025). EgoPoints: Advancing Point Tracking for Egocentric Videos. IEEE/CVF Winter Conference on Applications of Computer Vision (WACV). <a href="https://arxiv.org/abs/2412.04592">ArXiv</a> | <a href="https://ahmaddarkhalil.github.io/EgoPoints/">Webpage</a> | <a href="https://github.com/AhmadDarKhalil/EgoPoints">Code and Benchmark</a></p>
-              </td></tr></table>
-      
-    <h3><a href="https://soczech.github.io/showhowto/">ShowHowTo</a></h3>
-      <table><tr><td width="40%">  <a href="https://soczech.github.io/showhowto/"><video autoplay muted loop width="100%">
+              </video></a>
+    </div>
+    <div class="project-details">
+      <p>A Darkhalil, R Guerrier, A W Harley, D Damen (2025). EgoPoints: Advancing Point Tracking for Egocentric Videos. IEEE/CVF Winter Conference on Applications of Computer Vision (WACV). <a href="https://arxiv.org/abs/2412.04592">ArXiv</a> | <a href="https://ahmaddarkhalil.github.io/EgoPoints/">Webpage</a> | <a href="https://github.com/AhmadDarKhalil/EgoPoints">Code and Benchmark</a></p>
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="https://soczech.github.io/showhowto/">ShowHowTo</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://soczech.github.io/showhowto/"><video autoplay muted loop playsinline>
           <source src="./videos/ShowHowTo.mp4" type="video/mp4">
-              </video></a></td><td valign="top">
-    <p>T Soucek, P Gatti, M Wray, I Laptev, D Damen, J Sivic (2025). ShowHowTo: Generating Scene-Conditioned Step-by-Step Visual Instructions. IEEE/CVF Computer Vision and Pattern Recognition (CVPR). <a href="https://arxiv.org/abs/2412.01987">ArXiv</a> | <a href="https://soczech.github.io/showhowto/">Website</a> | <a href="https://github.com/soCzech/showhowto">Code and Dataset</a> | <a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Soucek_ShowHowTo_Generating_Scene-Conditioned_Step-by-Step_Visual_Instructions_CVPR_2025_paper.pdf"> CVF </a></p>
-              </td></tr></table>
+              </video></a>
+    </div>
+    <div class="project-details">
+      <p>T Soucek, P Gatti, M Wray, I Laptev, D Damen, J Sivic (2025). ShowHowTo: Generating Scene-Conditioned Step-by-Step Visual Instructions. IEEE/CVF Computer Vision and Pattern Recognition (CVPR). <a href="https://arxiv.org/abs/2412.01987">ArXiv</a> | <a href="https://soczech.github.io/showhowto/">Website</a> | <a href="https://github.com/soCzech/showhowto">Code and Dataset</a> | <a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Soucek_ShowHowTo_Generating_Scene-Conditioned_Step-by-Step_Visual_Instructions_CVPR_2025_paper.pdf"> CVF </a></p>
+    </div>
+  </div>
+</article>
 
-     <h3><a href="https://tobyperrett.github.io/its-just-another-day/">It's Just Another Day</a></h3>
-      <table><tr><td width="20%"><div width="20%"><a href="https://tobyperrett.github.io/its-just-another-day/"><img src="e.gif" max-width="100%"/></a></div></td><td valign="top">
-          <p>T Perrett, T Han, D Damen, A Zisserman (2026). It's Just Another Day: Unique Video Captioning by Discriminative Prompting. International Journal of Computer Vision (IJCV) 134, 60. <a href="https://doi.org/10.1007/s11263-025-02664-4">Open Access</a> | <a href="https://tobyperrett.github.io/its-just-another-day/">Website</a> | <a href="https://github.com/tobyperrett/its-just-another-day-release">Code and Benchmark</a></p>
-          <p>T Perrett, T Han, D Damen, A Zisserman (2024). It's Just Another Day: Unique Video Captioning by Discriminative Prompting. ACCV (<b><font color="red">Best Paper Award</font></b>) <a href="https://arxiv.org/abs/2410.11702">ArXiv</a> | <a href="https://tobyperrett.github.io/its-just-another-day/">Website</a> | <a href="https://github.com/tobyperrett/its-just-another-day-release">Code and Benchmark</a></p>
-              </td></tr></table>     
-      
-    <h3><a href="https://gabrielegoletto.github.io/AMEGO/">AMEGO: Active Memory from long EGOcentric videos</a></h3>
-      <table><tr><td width="25%">  <a href="https://gabrielegoletto.github.io/AMEGO/"><video autoplay muted loop width="100%">
+<article class="project-card">
+  <h3 class="project-title"><a href="https://tobyperrett.github.io/its-just-another-day/">It's Just Another Day</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://tobyperrett.github.io/its-just-another-day/"><img src="e.gif"/></a>
+    </div>
+    <div class="project-details">
+      <p>T Perrett, T Han, D Damen, A Zisserman (2026). It's Just Another Day: Unique Video Captioning by Discriminative Prompting. International Journal of Computer Vision (IJCV) 134, 60. <a href="https://doi.org/10.1007/s11263-025-02664-4">Open Access</a> | <a href="https://tobyperrett.github.io/its-just-another-day/">Website</a> | <a href="https://github.com/tobyperrett/its-just-another-day-release">Code and Benchmark</a></p>
+      <p>T Perrett, T Han, D Damen, A Zisserman (2024). It's Just Another Day: Unique Video Captioning by Discriminative Prompting. ACCV (<span class="award">Best Paper Award</span>) <a href="https://arxiv.org/abs/2410.11702">ArXiv</a> | <a href="https://tobyperrett.github.io/its-just-another-day/">Website</a> | <a href="https://github.com/tobyperrett/its-just-another-day-release">Code and Benchmark</a></p>
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="https://gabrielegoletto.github.io/AMEGO/">AMEGO: Active Memory from long EGOcentric videos</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://gabrielegoletto.github.io/AMEGO/"><video autoplay muted loop playsinline>
           <source src="./videos/AMEGO.mp4" type="video/mp4">
-              </video></a></td><td valign="top">
-    <p>G Goletto, T Nagarajan, G Averta, D Damen (2024). AMEGO: Active Memory from long EGOcentric videos. ECCV <a href="https://arxiv.org/abs/2409.10917">ArXiv</a> | <a href="https://gabrielegoletto.github.io/AMEGO/">Website</a> | <a href="https://github.com/gabrielegoletto/AMEGO/tree/master/AMB">AMB Benchmark</a> | <a href="https://github.com/gabrielegoletto/AMEGO">Code</a></p>
-              </td></tr></table>
-            
-                                  <h3><a href="https://sid2697.github.io/hoi-ref/">HOI-Ref: Hand-Object Interaction Referral</a></h3>
-      <table><tr><td width="30%">  <a href="https://sid2697.github.io/hoi-ref/"><img src="./hoi-ref.png"/></a></td><td valign="top">
-    <p>S Bansal, M Wray, D Damen (2024). HOI-Ref: Hand-Object Interaction Referral in Egocentric Vision. <a href="https://arxiv.org/abs/2404.09933">ArXiv</a> | <a href="https://sid2697.github.io/hoi-ref/">Website</a> | <a href="https://github.com/Sid2697/HOI-Ref/blob/main/hoiqa_dataset/HOIQA_README.md">HOI-QA Dataset</a> | <a href="https://github.com/Sid2697/HOI-Ref">Models and Code</a></p>
-              </td></tr></table>
-      
-                                  <h3><a href="https://jacobchalk.github.io/TIM-Project/">TIM: A Time Interval Machine</a></h3>
-      <table><tr><td width="30%">  <a href="https://jacobchalk.github.io/TIM-Project/"><img src="./TIM-Teaser.png"/></a></td><td valign="top">
-    <p>TIM: A Time Interval Machine for Audio-Visual Action Recognition. Jacob Chalk, Jaesung Huh, Evangelos Kazakos, Andrew Zisserman, Dima Damen (2024). IEEE/CVF Computer Vision and Pattern Recognition (CVPR).  <a href="https://jacobchalk.github.io/TIM-Project/">Webpage</a> | <a href="https://github.com/JacobChalk/TIM">Code and Models</a> | <a href="https://arxiv.org/abs/2404.05559">ArXiv</a> | <a href="https://openaccess.thecvf.com/content/CVPR2024/papers/Chalk_TIM_A_Time_Interval_Machine_for_Audio-Visual_Action_Recognition_CVPR_2024_paper.pdf">CVF PDF</a></p> 
-              </td></tr></table>
+              </video></a>
+    </div>
+    <div class="project-details">
+      <p>G Goletto, T Nagarajan, G Averta, D Damen (2024). AMEGO: Active Memory from long EGOcentric videos. ECCV <a href="https://arxiv.org/abs/2409.10917">ArXiv</a> | <a href="https://gabrielegoletto.github.io/AMEGO/">Website</a> | <a href="https://github.com/gabrielegoletto/AMEGO/tree/master/AMB">AMB Benchmark</a> | <a href="https://github.com/gabrielegoletto/AMEGO">Code</a></p>
+    </div>
+  </div>
+</article>
 
-                                  <h3><a href="./OSNOM/">Out of Sight, not Out of Mind</a></h3>
-      <table><tr><td width="30%">  <a href="./OSNOM/"><img src="./OSNOM/teaser_OSNOM.png"/></a></td><td valign="top">
-    <p>Spatial Cognition from Egocentric Video: Out of Sight, Not Out of Mind. Chiara Plizzari, Shubham Goel, Toby Perrett, Jacob Chalk, Angjoo Kanazawa, Dima Damen  (2025). 3DV <a href="./OSNOM/">Webpage</a> | <a href="https://arxiv.org/abs/2404.05072">ArXiv</a> | <a href="https://youtu.be/Bo25xedgugY">Video</a></p> 
-              </td></tr></table>
-      
-                            <h3><a href="https://sinhasaptarshi.github.io/escounts/">Every Shot Counts</a></h3>
-      <table><tr><td width="20%">  <a href="https://sinhasaptarshi.github.io/escounts/"><video autoplay muted loop width="100%">
+<article class="project-card">
+  <h3 class="project-title"><a href="https://sid2697.github.io/hoi-ref/">HOI-Ref: Hand-Object Interaction Referral</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://sid2697.github.io/hoi-ref/"><img src="./hoi-ref.png"/></a>
+    </div>
+    <div class="project-details">
+      <p>S Bansal, M Wray, D Damen (2024). HOI-Ref: Hand-Object Interaction Referral in Egocentric Vision. <a href="https://arxiv.org/abs/2404.09933">ArXiv</a> | <a href="https://sid2697.github.io/hoi-ref/">Website</a> | <a href="https://github.com/Sid2697/HOI-Ref/blob/main/hoiqa_dataset/HOIQA_README.md">HOI-QA Dataset</a> | <a href="https://github.com/Sid2697/HOI-Ref">Models and Code</a></p>
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="https://jacobchalk.github.io/TIM-Project/">TIM: A Time Interval Machine</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://jacobchalk.github.io/TIM-Project/"><img src="./TIM-Teaser.png"/></a>
+    </div>
+    <div class="project-details">
+      <p>TIM: A Time Interval Machine for Audio-Visual Action Recognition. Jacob Chalk, Jaesung Huh, Evangelos Kazakos, Andrew Zisserman, Dima Damen (2024). IEEE/CVF Computer Vision and Pattern Recognition (CVPR).  <a href="https://jacobchalk.github.io/TIM-Project/">Webpage</a> | <a href="https://github.com/JacobChalk/TIM">Code and Models</a> | <a href="https://arxiv.org/abs/2404.05559">ArXiv</a> | <a href="https://openaccess.thecvf.com/content/CVPR2024/papers/Chalk_TIM_A_Time_Interval_Machine_for_Audio-Visual_Action_Recognition_CVPR_2024_paper.pdf">CVF PDF</a></p>
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="./OSNOM/">Out of Sight, not Out of Mind</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="./OSNOM/"><img src="./OSNOM/teaser_OSNOM.png"/></a>
+    </div>
+    <div class="project-details">
+      <p>Spatial Cognition from Egocentric Video: Out of Sight, Not Out of Mind. Chiara Plizzari, Shubham Goel, Toby Perrett, Jacob Chalk, Angjoo Kanazawa, Dima Damen  (2025). 3DV <a href="./OSNOM/">Webpage</a> | <a href="https://arxiv.org/abs/2404.05072">ArXiv</a> | <a href="https://youtu.be/Bo25xedgugY">Video</a></p>
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="https://sinhasaptarshi.github.io/escounts/">Every Shot Counts</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://sinhasaptarshi.github.io/escounts/"><video autoplay muted loop playsinline>
           <source src="./videos/counting.mp4" type="video/mp4">
-              </video></a></td><td valign="top">
-    <p>Every Shot Counts: Using Exemplars for Repetition Counting in Videos. Saptarshi Sinha, Alexandros Stergiou, Dima Damen  (2024). Asian Conference on Computer Vision (ACCV). <a href="https://sinhasaptarshi.github.io/escounts/">Webpage</a> | <a href="https://github.com/sinhasaptarshi/EveryShotCounts">Code</a> | <a href="https://arxiv.org/abs/2403.18074">ArXiv</a></p> <p>We propose an exemplar-based approach that discovers visual correspondence of video exemplars across repetitions within target videos. Our proposed Every Shot Counts (ESCounts) model is an attention-based encoder-decoder that encodes videos of varying lengths alongside exemplars from the same and different videos. </p>
-              </td></tr></table>
-      
-                      <h3><a href="https://soczech.github.io/genhowto/">GenHowTo</a></h3>
-      <table><tr><td width="20%">  <a href="https://soczech.github.io/genhowto/"><video autoplay muted loop width="100%">
+              </video></a>
+    </div>
+    <div class="project-details">
+      <p>Every Shot Counts: Using Exemplars for Repetition Counting in Videos. Saptarshi Sinha, Alexandros Stergiou, Dima Damen  (2024). Asian Conference on Computer Vision (ACCV). <a href="https://sinhasaptarshi.github.io/escounts/">Webpage</a> | <a href="https://github.com/sinhasaptarshi/EveryShotCounts">Code</a> | <a href="https://arxiv.org/abs/2403.18074">ArXiv</a></p>
+      <p>We propose an exemplar-based approach that discovers visual correspondence of video exemplars across repetitions within target videos. Our proposed Every Shot Counts (ESCounts) model is an attention-based encoder-decoder that encodes videos of varying lengths alongside exemplars from the same and different videos. </p>
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="https://soczech.github.io/genhowto/">GenHowTo</a></h3>
+  <div class="project-body">
+    <div class="project-media project-media--dual">
+      <a href="https://soczech.github.io/genhowto/"><video autoplay muted loop playsinline>
           <source src="https://data.ciirc.cvut.cz/public/projects/2023GenHowTo/interp-01.mp4" type="video/mp4">
-              </video></a></td><td width="20%">  <a href="https://soczech.github.io/genhowto/"><video autoplay muted loop width="100%">
+              </video></a>
+        <a href="https://soczech.github.io/genhowto/"><video autoplay muted loop playsinline>
           <source src="https://data.ciirc.cvut.cz/public/projects/2023GenHowTo/interp-04.mp4" type="video/mp4">
-              </video></a></td><td valign="top">
-    <p>GenHowTo: Learning to Generate Actions and State Transformations from Instructional Videos. Tomas Soucek, Dima Damen, Michael Wray, Ivan Laptev, Josef Sivic  (2024). IEEE/CVF Computer Vision and Pattern Recognition (CVPR). <a href="https://soczech.github.io/genhowto/">Webpage</a> | <a href="https://github.com/soczech/GenHowTo">Code</a> | <a href="https://arxiv.org/abs/2312.07322">ArXiv</a> | <a href="https://openaccess.thecvf.com/content/CVPR2024/papers/Souek_GenHowTo_Learning_to_Generate_Actions_and_State_Transformations_from_Instructional_CVPR_2024_paper.pdf">CVF PDF</a></p>
-              </td></tr></table>
-      
-                            <h3><a href="https://zhifanzhu.github.io/getagrip/">Get A Grip</a></h3>
-      <table><tr><td width="30%">  <a href="https://zhifanzhu.github.io/getagrip/"><img src="./Get-A-Grip-Teaser.png" width="100%"/></a></td><td valign="top">
-    <p>Get a Grip: Reconstructing Hand-Object Stable Grasps in Egocentric Videos. Zhifan Zhu and Dima Damen  (2024). ArXiv. <a href="https://zhifanzhu.github.io/getagrip/">Webpage</a> | <a href="https://github.com/zhifanzhu/getagrip">EPIC-Grasps Dataset and Code</a> | <a href="https://arxiv.org/abs/2312.15719">ArXiv (v2)</a></p>
-              </td></tr></table>
-      
-      <h3><a href="https://rank2reward.github.io">Rank2Reward</a></h3>
-      <table><tr><td width="30%">  <a href="https://rank2reward.github.io"><img src="./Rank2Rewards-Ego4D.gif" width="100%"/></a></td><td valign="top">
-    <p>Rank2Reward: Learning Shaped Reward Functions from Passive Video. Daniel Yang, Davin Tjia, Jacob Berg, Dima Damen, Pulkit Agrawal and Abhishek Gupta  (2024). IEEE International Conference on Robotics and Automation (ICRA).<a href="https://rank2reward.github.io">Webpage</a> | <a href="https://arxiv.org/abs/2404.14735">ArXiv</a></p>
-              </td></tr></table>
-      
-          <h3><a href="http://ego-exo4d-data.org">Ego-Exo4D</a></h3>
-          <table><tr><td width="30%">  <a href="http://ego-exo4d-data.org"><video autoplay muted loop width="100%">
+              </video></a>
+    </div>
+    <div class="project-details">
+      <p>GenHowTo: Learning to Generate Actions and State Transformations from Instructional Videos. Tomas Soucek, Dima Damen, Michael Wray, Ivan Laptev, Josef Sivic  (2024). IEEE/CVF Computer Vision and Pattern Recognition (CVPR). <a href="https://soczech.github.io/genhowto/">Webpage</a> | <a href="https://github.com/soczech/GenHowTo">Code</a> | <a href="https://arxiv.org/abs/2312.07322">ArXiv</a> | <a href="https://openaccess.thecvf.com/content/CVPR2024/papers/Souek_GenHowTo_Learning_to_Generate_Actions_and_State_Transformations_from_Instructional_CVPR_2024_paper.pdf">CVF PDF</a></p>
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="https://zhifanzhu.github.io/getagrip/">Get A Grip</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://zhifanzhu.github.io/getagrip/"><img src="./Get-A-Grip-Teaser.png"/></a>
+    </div>
+    <div class="project-details">
+      <p>Get a Grip: Reconstructing Hand-Object Stable Grasps in Egocentric Videos. Zhifan Zhu and Dima Damen  (2024). ArXiv. <a href="https://zhifanzhu.github.io/getagrip/">Webpage</a> | <a href="https://github.com/zhifanzhu/getagrip">EPIC-Grasps Dataset and Code</a> | <a href="https://arxiv.org/abs/2312.15719">ArXiv (v2)</a></p>
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="https://rank2reward.github.io">Rank2Reward</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://rank2reward.github.io"><img src="./Rank2Rewards-Ego4D.gif"/></a>
+    </div>
+    <div class="project-details">
+      <p>Rank2Reward: Learning Shaped Reward Functions from Passive Video. Daniel Yang, Davin Tjia, Jacob Berg, Dima Damen, Pulkit Agrawal and Abhishek Gupta  (2024). IEEE International Conference on Robotics and Automation (ICRA).<a href="https://rank2reward.github.io">Webpage</a> | <a href="https://arxiv.org/abs/2404.14735">ArXiv</a></p>
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="http://ego-exo4d-data.org">Ego-Exo4D</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="http://ego-exo4d-data.org"><video autoplay muted loop playsinline>
           <source src="./videos/Ego-Exo4D.mp4" type="video/mp4">
-              </video></a></td><td valign="top">
-        <p><a href="http://ego-exo4d-data.org">Webpage and Dataset</a> |<a href="https://youtu.be/GdooXEBAnI8">Video</a></p>
-    <p>Ego-Exo4D : Understanding Skilled Human Activity from First- and Third-Person Perspectives. K Grauman et al. (2024). IEEE/CVF Computer Vision and Pattern Recognition (CVPR). <a href="http://arxiv.org/abs/2311.18259">ArXiv</a>, <a href="http://ego-exo4d-data.org">Webpage</a>, <a href="http://ego-exo4d-data.org/paper/ego-exo4d.pdf">PDF</a> | <a href="https://openaccess.thecvf.com/content/CVPR2024/papers/Grauman_Ego-Exo4D_Understanding_Skilled_Human_Activity_from_First-_and_Third-Person_Perspectives_CVPR_2024_paper.pdf">CVF PDF</a>
+              </video></a>
+    </div>
+    <div class="project-details">
+      <p><a href="http://ego-exo4d-data.org">Webpage and Dataset</a> |<a href="https://youtu.be/GdooXEBAnI8">Video</a></p>
+      <p>Ego-Exo4D : Understanding Skilled Human Activity from First- and Third-Person Perspectives. K Grauman et al. (2024). IEEE/CVF Computer Vision and Pattern Recognition (CVPR). <a href="http://arxiv.org/abs/2311.18259">ArXiv</a>, <a href="http://ego-exo4d-data.org">Webpage</a>, <a href="http://ego-exo4d-data.org/paper/ego-exo4d.pdf">PDF</a> | <a href="https://openaccess.thecvf.com/content/CVPR2024/papers/Grauman_Ego-Exo4D_Understanding_Skilled_Human_Activity_from_First-_and_Third-Person_Perspectives_CVPR_2024_paper.pdf">CVF PDF</a>
     </p>
-              <p><b>Journal Version:</b> Ego-Exo4D : Understanding Skilled Human Activity from First- and Third-Person Perspectives. K Grauman et al. (2025). International Journal of Computer Vision. <a href="https://link.springer.com/article/10.1007/s11263-025-02557-6">Open Access</a> | <a href="https://link.springer.com/content/pdf/10.1007/s11263-025-02557-6.pdf">PDF</a></p>
-              </td></tr></table>
+      <p><b>Journal Version:</b> Ego-Exo4D : Understanding Skilled Human Activity from First- and Third-Person Perspectives. K Grauman et al. (2025). International Journal of Computer Vision. <a href="https://link.springer.com/article/10.1007/s11263-025-02557-6">Open Access</a> | <a href="https://link.springer.com/content/pdf/10.1007/s11263-025-02557-6.pdf">PDF</a></p>
+    </div>
+  </div>
+</article>
 
-                <h3><a href="https://openreview.net/forum?id=V3974SUk1w">The Future of Egocentric Vision.</a></h3>
-      <table><tr><td width="40%">  <a href="https://arxiv.org/abs/2308.07123"><img src="./outlook.png"/></a></td><td valign="top">
-    <p>An Outlook into the Future of Egocentric Vision. C Plizzari*, G Goletto*, A Furnari*, S Bansal*, F Ragusa*, GM Farinella, D Damen, T Tommasi.  (2024). International Journal of Computer Vision (IJCV), vol. 132, pp. 4880-4936. <a href="https://rdcu.be/dYfRk">PDF</a> | <a href="https://openreview.net/forum?id=V3974SUk1w">Open Review Preprint</a> | <a href="https://arxiv.org/abs/2308.07123">ArXiv</a></p>
-              </td></tr></table>
-      
-          <h3><a href="https://keflanagan.github.io/CliMer-TSG/">Learning Temporal Sentence Grounding From Narrated EgoVideos</a></h3>
-      <table><tr><td width="40%">  <a href="https://keflanagan.github.io/CliMer-TSG/"><img src="./CliMer.png"/></a></td><td valign="top">
-    <p>Learning Temporal Sentence Grounding From Narrated EgoVideos. K Flanagan, D Damen, M Wray (2023). British Machine Vision Conference (BMVC). <a href="https://arxiv.org/abs/2310.17395">ArXiv Camera Ready</a> | <a href="https://keflanagan.github.io/CliMer-TSG/">Project Webpage</a> | <a href="https://github.com/keflanagan/CliMer">Code and Models</a></p>
-              </td></tr></table>
-      
-    <h3><a href="http://epic-kitchens.github.io/epic-fields">EPIC Fields: Marrying 3D Geometry and Video Understanding</a></h3>
-          <table><tr><td width="40%">  <a href="http://epic-kitchens.github.io/epic-fields"><video autoplay muted width="100%">
+<article class="project-card">
+  <h3 class="project-title"><a href="https://openreview.net/forum?id=V3974SUk1w">The Future of Egocentric Vision.</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://arxiv.org/abs/2308.07123"><img src="./outlook.png"/></a>
+    </div>
+    <div class="project-details">
+      <p>An Outlook into the Future of Egocentric Vision. C Plizzari*, G Goletto*, A Furnari*, S Bansal*, F Ragusa*, GM Farinella, D Damen, T Tommasi.  (2024). International Journal of Computer Vision (IJCV), vol. 132, pp. 4880-4936. <a href="https://rdcu.be/dYfRk">PDF</a> | <a href="https://openreview.net/forum?id=V3974SUk1w">Open Review Preprint</a> | <a href="https://arxiv.org/abs/2308.07123">ArXiv</a></p>
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="https://keflanagan.github.io/CliMer-TSG/">Learning Temporal Sentence Grounding From Narrated EgoVideos</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://keflanagan.github.io/CliMer-TSG/"><img src="./CliMer.png"/></a>
+    </div>
+    <div class="project-details">
+      <p>Learning Temporal Sentence Grounding From Narrated EgoVideos. K Flanagan, D Damen, M Wray (2023). British Machine Vision Conference (BMVC). <a href="https://arxiv.org/abs/2310.17395">ArXiv Camera Ready</a> | <a href="https://keflanagan.github.io/CliMer-TSG/">Project Webpage</a> | <a href="https://github.com/keflanagan/CliMer">Code and Models</a></p>
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="http://epic-kitchens.github.io/epic-fields">EPIC Fields: Marrying 3D Geometry and Video Understanding</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="http://epic-kitchens.github.io/epic-fields"><video autoplay muted playsinline>
           <source src="./videos/fields.mp4" type="video/mp4">
-              </video></a></td><td valign="top">
-        <p><a href="https://youtu.be/RcacE26eObE">Trailer</a> | <a href="https://epic-kitchens.github.io/epic-fields/#downloads">Download</a></p>
-    <p>EPIC Fields: Marrying 3D Geometry and Video Understanding. V Tschernezki*, A Darkhalil*, Z Zhu*, D Fouhey, I Laina, D Larlus, D Damen, A Vedaldi (2023). Neural Information Processing Systems (NeurIPS) <a href="http://arxiv.org/abs/2306.08731">Preprint</a>, <a href="http://epic-kitchens.github.io/epic-fields">Webpage</a>
+              </video></a>
+    </div>
+    <div class="project-details">
+      <p><a href="https://youtu.be/RcacE26eObE">Trailer</a> | <a href="https://epic-kitchens.github.io/epic-fields/#downloads">Download</a></p>
+      <p>EPIC Fields: Marrying 3D Geometry and Video Understanding. V Tschernezki*, A Darkhalil*, Z Zhu*, D Fouhey, I Laina, D Larlus, D Damen, A Vedaldi (2023). Neural Information Processing Systems (NeurIPS) <a href="http://arxiv.org/abs/2306.08731">Preprint</a>, <a href="http://epic-kitchens.github.io/epic-fields">Webpage</a>
     </p>
-              </td></tr></table>
-      
-          <h3><a href="https://github.com/Chiaraplizz/ARGO1M-What-can-a-cook">What can a cook in Italy teach a mechanic in India?</a></h3>
-          <table><tr><td>  <a href="https://github.com/Chiaraplizz/ARGO1M-What-can-a-cook"><img src="./WhatACook.png"/></a></td><td valign="top">
-    <p>What can a cook in Italy teach a mechanic in India? Action Recognition Generalisation Over Scenarios and Locations. C Plizzari, T Perrett, B Caputo, D Damen. ICCV 2023 <a href="https://arxiv.org/abs/2306.08713">Preprint</a> | <a href="https://github.com/Chiaraplizz/ARGO1M-What-can-a-cook#dataset-argo1m">Dataset</a> | <a href="https://github.com/Chiaraplizz/ARGO1M-What-can-a-cook">Code</a> | <a href="https://openaccess.thecvf.com/content/ICCV2023/papers/Plizzari_What_Can_a_Cook_in_Italy_Teach_a_Mechanic_in_ICCV_2023_paper.pdf">CVF PDF</a>
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="https://github.com/Chiaraplizz/ARGO1M-What-can-a-cook">What can a cook in Italy teach a mechanic in India?</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://github.com/Chiaraplizz/ARGO1M-What-can-a-cook"><img src="./WhatACook.png"/></a>
+    </div>
+    <div class="project-details">
+      <p>What can a cook in Italy teach a mechanic in India? Action Recognition Generalisation Over Scenarios and Locations. C Plizzari, T Perrett, B Caputo, D Damen. ICCV 2023 <a href="https://arxiv.org/abs/2306.08713">Preprint</a> | <a href="https://github.com/Chiaraplizz/ARGO1M-What-can-a-cook#dataset-argo1m">Dataset</a> | <a href="https://github.com/Chiaraplizz/ARGO1M-What-can-a-cook">Code</a> | <a href="https://openaccess.thecvf.com/content/ICCV2023/papers/Plizzari_What_Can_a_Cook_in_Italy_Teach_a_Mechanic_in_ICCV_2023_paper.pdf">CVF PDF</a>
     </p>
-              </td></tr></table>
-      
-      <h3><a href="https://tobyperrett.github.io/lmr/">Use Your Head: Improving Long-Tail Video Recognition</a></h3>
-          <table><tr><td width="30%">  <a href="https://tobyperrett.github.io/lmr/"><img src="fig1_200.jpg"/></a></td><td valign="top">
-        <p><a href="https://openaccess.thecvf.com/content/CVPR2023/papers/Perrett_Use_Your_Head_Improving_Long-Tail_Video_Recognition_CVPR_2023_paper.pdf">CVF PDF</a> | <a href="https://openaccess.thecvf.com/content/CVPR2023/supplemental/Perrett_Use_Your_Head_CVPR_2023_supplemental.pdf">CVF Supp</a> | <a href="https://arxiv.org/abs/2304.01143">ArXiv</a> | <a href="https://tobyperrett.github.io/lmr/">Webpage</a> | <a href="https://github.com/tobyperrett/lmr-release">Benchmarks, Code and Models</a></p>
-    <p>Use Your Head: Improving Long-Tail Video Recognition. T Perrett, S Sinha, T Burghardt, M Mirmehdi, D Damen. CVPR 2023.
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="https://tobyperrett.github.io/lmr/">Use Your Head: Improving Long-Tail Video Recognition</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://tobyperrett.github.io/lmr/"><img src="fig1_200.jpg"/></a>
+    </div>
+    <div class="project-details">
+      <p><a href="https://openaccess.thecvf.com/content/CVPR2023/papers/Perrett_Use_Your_Head_Improving_Long-Tail_Video_Recognition_CVPR_2023_paper.pdf">CVF PDF</a> | <a href="https://openaccess.thecvf.com/content/CVPR2023/supplemental/Perrett_Use_Your_Head_CVPR_2023_supplemental.pdf">CVF Supp</a> | <a href="https://arxiv.org/abs/2304.01143">ArXiv</a> | <a href="https://tobyperrett.github.io/lmr/">Webpage</a> | <a href="https://github.com/tobyperrett/lmr-release">Benchmarks, Code and Models</a></p>
+      <p>Use Your Head: Improving Long-Tail Video Recognition. T Perrett, S Sinha, T Burghardt, M Mirmehdi, D Damen. CVPR 2023.
     </p>
-              </td></tr></table>     
-      
-            
-      <h3><a href="https://alexandrosstergiou.github.io/project_pages/TemPr/index.html">Temporal Progressive Attention for Early Action Prediction</a></h3>
-          <table><tr><td width="20%">  <a href="https://alexandrosstergiou.github.io/project_pages/TemPr/index.html"><img src="TemPr.jpg"/></a></td><td valign="top">
-        <p><a href="https://openaccess.thecvf.com/content/CVPR2023/papers/Stergiou_The_Wisdom_of_Crowds_Temporal_Progressive_Attention_for_Early_Action_CVPR_2023_paper.pdf">CVF PDF</a> | <a href="https://openaccess.thecvf.com/content/CVPR2023/supplemental/Stergiou_The_Wisdom_of_CVPR_2023_supplemental.pdf">CVF Supp</a> |  <a href="http://arxiv.org/abs/2204.13340">ArXiv</a> | <a href="https://alexandrosstergiou.github.io/project_pages/TemPr/">Webpage</a> | <a href="https://github.com/alexandrosstergiou/progressive-action-prediction">Code</a></p>
-    <p>The Wisdom of Crowds: Temporal Progressive Attention for Early Action Prediction. A Stergiou, D Damen. CVPR 2023.
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="https://alexandrosstergiou.github.io/project_pages/TemPr/index.html">Temporal Progressive Attention for Early Action Prediction</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://alexandrosstergiou.github.io/project_pages/TemPr/index.html"><img src="TemPr.jpg"/></a>
+    </div>
+    <div class="project-details">
+      <p><a href="https://openaccess.thecvf.com/content/CVPR2023/papers/Stergiou_The_Wisdom_of_Crowds_Temporal_Progressive_Attention_for_Early_Action_CVPR_2023_paper.pdf">CVF PDF</a> | <a href="https://openaccess.thecvf.com/content/CVPR2023/supplemental/Stergiou_The_Wisdom_of_CVPR_2023_supplemental.pdf">CVF Supp</a> |  <a href="http://arxiv.org/abs/2204.13340">ArXiv</a> | <a href="https://alexandrosstergiou.github.io/project_pages/TemPr/">Webpage</a> | <a href="https://github.com/alexandrosstergiou/progressive-action-prediction">Code</a></p>
+      <p>The Wisdom of Crowds: Temporal Progressive Attention for Early Action Prediction. A Stergiou, D Damen. CVPR 2023.
     </p>
-              </td></tr></table>   
-      
-     <h3><a href="http://epic-kitchens.github.io/epic-sounds">EPIC-SOUNDS: A Large-Scale Dataset of Actions that Sound</a></h3>
-          <table><tr><td width="40%">  <a href="http://epic-kitchens.github.io/epic-sounds"><video autoplay muted width="100%">
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="http://epic-kitchens.github.io/epic-sounds">EPIC-SOUNDS: A Large-Scale Dataset of Actions that Sound</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="http://epic-kitchens.github.io/epic-sounds"><video autoplay muted playsinline>
           <source src="./videos/sounds-s.mp4" type="video/mp4">
-              </video></a></td><td valign="top">
-        <p><a href="https://youtu.be/w-Bxat3Cgpk">Trailer</a> | <a href="https://epic-kitchens.github.io/epic-sounds/#downloads">Download</a></p>
-              <p>EPIC-SOUNDS: A Large-Scale Dataset of Actions that Sound. J Huh*, J Chalk*, E Kazakos, D Damen, A Zisserman. Journal Extended Version (2025). IEEE Transactions on Pattern Analysis and Machine Intelligence 47, pp. 9953-9965. <a href="https://doi.ieeecomputersociety.org/10.1109/TPAMI.2025.3590390">Journal Version (DOI)</a>, <a href="https://arxiv.org/abs/2302.00646">ArXiv</a>, <a href="http://epic-kitchens.github.io/epic-sounds">Webpage</a>
+              </video></a>
+    </div>
+    <div class="project-details">
+      <p><a href="https://youtu.be/w-Bxat3Cgpk">Trailer</a> | <a href="https://epic-kitchens.github.io/epic-sounds/#downloads">Download</a></p>
+      <p>EPIC-SOUNDS: A Large-Scale Dataset of Actions that Sound. J Huh*, J Chalk*, E Kazakos, D Damen, A Zisserman. Journal Extended Version (2025). IEEE Transactions on Pattern Analysis and Machine Intelligence 47, pp. 9953-9965. <a href="https://doi.ieeecomputersociety.org/10.1109/TPAMI.2025.3590390">Journal Version (DOI)</a>, <a href="https://arxiv.org/abs/2302.00646">ArXiv</a>, <a href="http://epic-kitchens.github.io/epic-sounds">Webpage</a>
     </p>
-    <p>EPIC-SOUNDS: A Large-Scale Dataset of Actions that Sound. J Huh*, J Chalk*, E Kazakos, D Damen, A Zisserman. ICASSP 2023. <a href="https://arxiv.org/abs/2302.00646v1">ArXiv</a>, <a href="http://epic-kitchens.github.io/epic-sounds">Webpage</a>
+      <p>EPIC-SOUNDS: A Large-Scale Dataset of Actions that Sound. J Huh*, J Chalk*, E Kazakos, D Damen, A Zisserman. ICASSP 2023. <a href="https://arxiv.org/abs/2302.00646v1">ArXiv</a>, <a href="http://epic-kitchens.github.io/epic-sounds">Webpage</a>
     </p>
-              </td></tr></table>
+    </div>
+  </div>
+</article>
 
-     <h3><a href="https://alexandrosstergiou.github.io/project_pages/PlayItBack/index.html">Play It Back: Iterative Attention for Audio Recognition</a></h3>
-          <table><tr><td width="40%">  <a href="https://alexandrosstergiou.github.io/project_pages/PlayItBack/index.html"><img src="PlayItBack-PlayItBack.png"/></a></td><td valign="top">
-        <p><a href="https://github.com/alexandrosstergiou/PlayItBack">Code</a></p>
-    <p>Play It Back: Iterative Attention for Audio Recognition. A Stergiou, D Damen. ICASSP 2023. <a href="https://arxiv.org/abs/2210.11328">ArXiv</a>, <a href="https://alexandrosstergiou.github.io/project_pages/PlayItBack/index.html">Webpage</a>
+<article class="project-card">
+  <h3 class="project-title"><a href="https://alexandrosstergiou.github.io/project_pages/PlayItBack/index.html">Play It Back: Iterative Attention for Audio Recognition</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://alexandrosstergiou.github.io/project_pages/PlayItBack/index.html"><img src="PlayItBack-PlayItBack.png"/></a>
+    </div>
+    <div class="project-details">
+      <p><a href="https://github.com/alexandrosstergiou/PlayItBack">Code</a></p>
+      <p>Play It Back: Iterative Attention for Audio Recognition. A Stergiou, D Damen. ICASSP 2023. <a href="https://arxiv.org/abs/2210.11328">ArXiv</a>, <a href="https://alexandrosstergiou.github.io/project_pages/PlayItBack/index.html">Webpage</a>
     </p>
-              </td></tr></table>
-      
-    <h3><a href="http://epic-kitchens.github.io/VISOR">VISOR: Video Segmentations and Object Relations</a></h3>
-          <table><tr><td width="40%">  <a href="http://epic-kitchens.github.io/VISOR"><video autoplay muted loop width="100%">
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="http://epic-kitchens.github.io/VISOR">VISOR: Video Segmentations and Object Relations</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="http://epic-kitchens.github.io/VISOR"><video autoplay muted loop playsinline>
           <source src="./videos/VISOR.mp4" type="video/mp4">
-              </video></a></td><td valign="top">
-        <p><a href="https://www.youtube.com/watch?v=yGodQAbYW_E">Trailer</a> | <a href="https://youtu.be/h5fmqBJ3BKM">Reveal @EPIC2022</a> | <a href="https://epic-kitchens.github.io/VISOR/#downloads">Download</a></p>
-    <p>EPIC-KITCHENS VISOR Benchmark: VIdeo Segmentations and Object Relations. A Darkhalil, D Shan, B Zhu, J Ma, A Kar, R Higgins, S Fidler, D Fouhey, D Damen. NeurIPS 2022. <a href="https://openreview.net/pdf?id=djnKHOjpb7I">PDF</a>, <a href="http://epic-kitchens.github.io/VISOR">Webpage</a>
+              </video></a>
+    </div>
+    <div class="project-details">
+      <p><a href="https://www.youtube.com/watch?v=yGodQAbYW_E">Trailer</a> | <a href="https://youtu.be/h5fmqBJ3BKM">Reveal @EPIC2022</a> | <a href="https://epic-kitchens.github.io/VISOR/#downloads">Download</a></p>
+      <p>EPIC-KITCHENS VISOR Benchmark: VIdeo Segmentations and Object Relations. A Darkhalil, D Shan, B Zhu, J Ma, A Kar, R Higgins, S Fidler, D Fouhey, D Damen. NeurIPS 2022. <a href="https://openreview.net/pdf?id=djnKHOjpb7I">PDF</a>, <a href="http://epic-kitchens.github.io/VISOR">Webpage</a>
     </p>
-              </td></tr></table>
+    </div>
+  </div>
+</article>
 
-            
-    <h3><a href="https://adrianofragomeni.github.io/ConTra-Context-Transformer/">ConTra: Context Transformer for Cross-Modal Retrieval</a></h3>
-    <a href="https://adrianofragomeni.github.io/ConTra-Context-Transformer/"><img src="./ConTra.jpg"/></a>
-    
-    <a href="https://youtu.be/vmMJlCAkY7o">Video</a><br/>
-    <p>ConTra: Context Transformer for Cross-Modal Retrieval. A Fragomeni, M Wray, D Damen. ACCV (2022) <b>Oral</b>. <a href="https://arxiv.org/abs/2210.04341">ArXiv</a> | <a href="https://adrianofragomeni.github.io/ConTra-Context-Transformer/ConTra.pdf">PDF Preprint</a> | <a href="https://adrianofragomeni.github.io/ConTra-Context-Transformer/">Project Webpage</a> | <a href="https://github.com/adrianofragomeni/ConTra">Code</a>
-        
-    <h3><a href="https://github.com/showlab/EgoVLP">Egocentric Video-Language PreTraining</a></h3>
-    <a href="https://github.com/showlab/EgoVLP"><img src="./EgoVLP.jpg"/></a>
-    
+<article class="project-card">
+  <h3 class="project-title"><a href="https://adrianofragomeni.github.io/ConTra-Context-Transformer/">ConTra: Context Transformer for Cross-Modal Retrieval</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://adrianofragomeni.github.io/ConTra-Context-Transformer/"><img src="./ConTra.jpg"/></a>
+    </div>
+    <div class="project-details">
+      <p><a href="https://youtu.be/vmMJlCAkY7o">Video</a></p>
+      <p>ConTra: Context Transformer for Cross-Modal Retrieval. A Fragomeni, M Wray, D Damen. ACCV (2022) <b>Oral</b>. <a href="https://arxiv.org/abs/2210.04341">ArXiv</a> | <a href="https://adrianofragomeni.github.io/ConTra-Context-Transformer/ConTra.pdf">PDF Preprint</a> | <a href="https://adrianofragomeni.github.io/ConTra-Context-Transformer/">Project Webpage</a> | <a href="https://github.com/adrianofragomeni/ConTra">Code</a></p>
+    </div>
+  </div>
+</article>
 
-    <p>Egocentric Video-Language Pretraining. KQ Lin, AJ Wang, M Soldan, M Wray, R Yan, EZ Xu, D Gao, R Tu, W Zhao, W Kong, C Cai, H Wang, D Damen, B Ghanem, W Liu, MZ Shou. NeurIPS (2022). <a href="https://arxiv.org/abs/2206.01670">ArXiv</a> | <a href="https://research-information.bris.ac.uk/en/publications/8739b625-0e5c-4e5e-9e14-de7b1f1aa12e">PDF Preprint</a> | <a href="https://github.com/showlab/EgoVLP">Project Webpage</a> | <a href="https://github.com/showlab/EgoVLP">Code</a>
-      
-      
-    <h3><a href="https://dimadamen.github.io/UnweaveNet">UnweaveNet: Unweaving Activity Stories</a></h3>
-    <a href="https://dimadamen.github.io/UnweaveNet"><img src="./UnweaveNet/concept.png" width=60%/></a>
-    
-    <a href="https://youtu.be/Fbod60urVaA">Video</a><br/>
-    <p>UnweaveNet: Unweaving Activity Stories. W Price, C Vondrick, D Damen. CVPR (2022). <a href="https://arxiv.org/abs/2112.10194">ArXiv Paper</a>
-     | <a href="https://dimadamen.github.io/UnweaveNet">Project Webpage</a> | <a href="https://github.com/willprice/activity-stories">Annotations</a></p>    
-      
-      <h3><a href="https://ego4d-data.org/">Ego4D: Around the World in 3,000 Hours of Egocentric Video</a></h3>
-    <a href="https://ego4d-data.org/"><img src="./Ego4D.png"/></a>
-    
-      <a href="https://ego4d-data.org/">Ego4D Project and Dataset</a> | <a href="https://www.youtube.com/watch?v=2dau0W0NVQY">Reveal Session Video</a> | <a href="https://drive.google.com/file/d/1oknfQIH9w1rXy6I1j5eUE6Cqh96UwZ4L/view?usp=sharing">Trailer Video</a><br/>
-      
-    <p>Around the World in 3,000 Hours of Egocentric Video. K Grauman (+83 Authors) et al. CVPR (2022). <a href="https://arxiv.org/abs/2110.07058">ArXiv</a>
+<article class="project-card">
+  <h3 class="project-title"><a href="https://github.com/showlab/EgoVLP">Egocentric Video-Language PreTraining</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://github.com/showlab/EgoVLP"><img src="./EgoVLP.jpg"/></a>
+    </div>
+    <div class="project-details">
+      <p>Egocentric Video-Language Pretraining. KQ Lin, AJ Wang, M Soldan, M Wray, R Yan, EZ Xu, D Gao, R Tu, W Zhao, W Kong, C Cai, H Wang, D Damen, B Ghanem, W Liu, MZ Shou. NeurIPS (2022). <a href="https://arxiv.org/abs/2206.01670">ArXiv</a> | <a href="https://research-information.bris.ac.uk/en/publications/8739b625-0e5c-4e5e-9e14-de7b1f1aa12e">PDF Preprint</a> | <a href="https://github.com/showlab/EgoVLP">Project Webpage</a> | <a href="https://github.com/showlab/EgoVLP">Code</a></p>
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="https://dimadamen.github.io/UnweaveNet">UnweaveNet: Unweaving Activity Stories</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://dimadamen.github.io/UnweaveNet"><img src="./UnweaveNet/concept.png"/></a>
+    </div>
+    <div class="project-details">
+      <p><a href="https://youtu.be/Fbod60urVaA">Video</a></p>
+      <p>UnweaveNet: Unweaving Activity Stories. W Price, C Vondrick, D Damen. CVPR (2022). <a href="https://arxiv.org/abs/2112.10194">ArXiv Paper</a>
+     | <a href="https://dimadamen.github.io/UnweaveNet">Project Webpage</a> | <a href="https://github.com/willprice/activity-stories">Annotations</a></p>
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="https://ego4d-data.org/">Ego4D: Around the World in 3,000 Hours of Egocentric Video</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://ego4d-data.org/"><img src="./Ego4D.png"/></a>
+    </div>
+    <div class="project-details">
+      <p><a href="https://ego4d-data.org/">Ego4D Project and Dataset</a> | <a href="https://www.youtube.com/watch?v=2dau0W0NVQY">Reveal Session Video</a> | <a href="https://drive.google.com/file/d/1oknfQIH9w1rXy6I1j5eUE6Cqh96UwZ4L/view?usp=sharing">Trailer Video</a></p>
+      <p>Around the World in 3,000 Hours of Egocentric Video. K Grauman (+83 Authors) et al. CVPR (2022). <a href="https://arxiv.org/abs/2110.07058">ArXiv</a>
     </p>
-      
-    <h3><a href="https://ekazakos.github.io/MTCN-project/">Temporal Context in Egocentric Video</a></h3>
-    <a href="https://ekazakos.github.io/MTCN-project/"><img src="./MTCN.png"/></a>
-    
-    <a href="https://youtu.be/AkvyX79RVvw">Video</a><br/>
-    <p>With a Little Help from my Temporal Context: Multimodal Egocentric Action Recognition. E Kazakos, J Huh, A Nagrani, A Zisserman, D Damen. BMVC (2021). <a href="https://arxiv.org/abs/2111.01024">ArXiv Paper</a>
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="https://ekazakos.github.io/MTCN-project/">Temporal Context in Egocentric Video</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://ekazakos.github.io/MTCN-project/"><img src="./MTCN.png"/></a>
+    </div>
+    <div class="project-details">
+      <p><a href="https://youtu.be/AkvyX79RVvw">Video</a></p>
+      <p>With a Little Help from my Temporal Context: Multimodal Egocentric Action Recognition. E Kazakos, J Huh, A Nagrani, A Zisserman, D Damen. BMVC (2021). <a href="https://arxiv.org/abs/2111.01024">ArXiv Paper</a>
      | <a href="https://ekazakos.github.io/MTCN-project/">Project Webpage</a> | <a href="https://github.com/ekazakos/MTCN">Code, features and models</a></p>
-      
+    </div>
+  </div>
+</article>
 
-
-    <h3><a href="http://epic-kitchens.github.io">Rescaling Egocentric Vision</a></h3>
-          <table><tr><td width="40%">  <a href="http://epic-kitchens.github.io"><video autoplay muted loop width="100%">
+<article class="project-card">
+  <h3 class="project-title"><a href="http://epic-kitchens.github.io">Rescaling Egocentric Vision</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="http://epic-kitchens.github.io"><video autoplay muted loop playsinline>
           <source src="https://epic-kitchens.github.io/static/videos/03x03_videoWall.webm" type="video/webm">
-          <source src="https://epic-kitchens.github.io/static/videos/03x03_videoWall.mp4" type="video/mp4">
           <source src="https://epic-kitchens.github.io/static/videos/03x03_videoWall.mp4" type="video/mp4">
           Sorry, we cannot display the EPIC-Kitchens 2018 video wall as
           your browser doesn't support HTML5 video.
-              </video></a></td><td valign="top">
-        <p><a href="https://youtu.be/8IzkrWAfAGg">Trailer</a> | <a href="https://youtu.be/MUlyXDDzbZU">Video Demonstration</a> | <a href="https://youtu.be/VraAGAxF9kc">Webinar</a> | <a href="https://epic-kitchens.github.io/2020-100#downloads">Download</a></p>
-    <p>Rescaling Egocentric Vision. D Damen, H Doughty, G Farinella, A Furnari, E Kazakos, J Ma, D Moltisanti, J Munro, T Perrett, W Price, M Wray. International Journal of Computer Vision (IJCV), vol. 130, no. 1, pp. 33-55 (2022). <a href="https://link.springer.com/content/pdf/10.1007/s11263-021-01531-2.pdf">IJCV paper</a>, <a href="https://arxiv.org/abs/2006.13256">ArXiv</a>, <a href="http://epic-kitchens.github.io">Webpage</a>
+              </video></a>
+    </div>
+    <div class="project-details">
+      <p><a href="https://youtu.be/8IzkrWAfAGg">Trailer</a> | <a href="https://youtu.be/MUlyXDDzbZU">Video Demonstration</a> | <a href="https://youtu.be/VraAGAxF9kc">Webinar</a> | <a href="https://epic-kitchens.github.io/2020-100#downloads">Download</a></p>
+      <p>Rescaling Egocentric Vision. D Damen, H Doughty, G Farinella, A Furnari, E Kazakos, J Ma, D Moltisanti, J Munro, T Perrett, W Price, M Wray. International Journal of Computer Vision (IJCV), vol. 130, no. 1, pp. 33-55 (2022). <a href="https://link.springer.com/content/pdf/10.1007/s11263-021-01531-2.pdf">IJCV paper</a>, <a href="https://arxiv.org/abs/2006.13256">ArXiv</a>, <a href="http://epic-kitchens.github.io">Webpage</a>
     </p>
-              <p>The EPIC-KITCHENS Dataset: Collection, Challenges and Baselines. D Damen, H Doughty, GM Farinella, S Fidler, A Furnari, E Kazakos, D Moltisanti, J Munro, T Perrett, W Price, M Wray. IEEE Transactions on Pattern Analysis and Machine Intelligence 43(11) pp 4125-4141 (2021). <a href="https://ieeexplore.ieee.org/document/9084270">IEEE</a>, <a href="https://arxiv.org/abs/2005.00343">Arxiv Preprint</a></p>
-              </td></tr></table>
-      
-    <h3><a href="https://arxiv.org/abs/2110.12812">Domain Adaptation in Video Retrieval</a></h3>
-    <a href="https://arxiv.org/abs/2110.12812"><img src="./Jonny2021.png"/></a>
-    
-    <p>Domain Adaptation in Multi-View Embedding for Cross-Modal Video Retrieval. J Munro, M Wray, D Larlus, G Csurka, D Damen. ArXiv (2021). <a href="https://arxiv.org/abs/2110.12812">ArXiv Paper</a>
-    </p>  
+      <p>The EPIC-KITCHENS Dataset: Collection, Challenges and Baselines. D Damen, H Doughty, GM Farinella, S Fidler, A Furnari, E Kazakos, D Moltisanti, J Munro, T Perrett, W Price, M Wray. IEEE Transactions on Pattern Analysis and Machine Intelligence 43(11) pp 4125-4141 (2021). <a href="https://ieeexplore.ieee.org/document/9084270">IEEE</a>, <a href="https://arxiv.org/abs/2005.00343">Arxiv Preprint</a></p>
+    </div>
+  </div>
+</article>
 
-    <h3><a href="https://mwray.github.io/SSVR/">Semantic Similarity in Video Retrieval</a></h3>
-    <a href="https://mwray.github.io/SSVR/"><img src="./SSR.png"/></a>
-    
-    <p>On Semantic Similarity in Video Retrieval. M Wray, H Doughty, D Damen. CVPR (2021). <a href="https://openaccess.thecvf.com/content/CVPR2021/papers/Wray_On_Semantic_Similarity_in_Video_Retrieval_CVPR_2021_paper.pdf">CVF PDF</a> | <a href="https://arxiv.org/abs/2103.10095">ArXiv Preprint</a> | <a href="https://mwray.github.io/SSVR/">Project Webpage</a> | <a href="https://youtu.be/pS9qa_B771I">Video</a>
-    </p>    
-
-    <h3><a href="https://tobyperrett.github.io/trxweb/">Temporal-Relational CrossTransformers</a></h3>
-    <a href="https://tobyperrett.github.io/trxweb/"><img src="./TRX.png"/></a>
-    
-    <p>Temporal-Relational CrossTransformers for Few-Shot Action Recognition. T Perrett, A Masullo, T Burghardt, M Mirmehdi, D Damen. CVPR (2021). <a href="https://openaccess.thecvf.com/content/CVPR2021/papers/Perrett_Temporal-Relational_CrossTransformers_for_Few-Shot_Action_Recognition_CVPR_2021_paper.pdf">CVF PDF</a> | <a href="https://arxiv.org/abs/2101.06184">ArXiv Preprint</a> | <a href="https://github.com/tobyperrett/trx">Code and Model</a> | <a href="https://tobyperrett.github.io/trxweb/">Project Webpage</a>
-    </p>    
-
-    <h3><a href="https://ekazakos.github.io/auditoryslowfast/">Slow-Fast Auditory Streams</a></h3>
-    <a href="https://ekazakos.github.io/auditoryslowfast/"><img src="./ICASSP2021.png"/></a>
-    
-    <p>Slow-Fast Auditory Streams For Audio Recognition. E Kazakos, A Nagrani, A Zisserman, D Damen. ICASSP (2021). <a href="https://arxiv.org/abs/2103.03516">ArXiv Preprint</a> | <a href="https://ieeexplore.ieee.org/document/9413376">IEEE PDF</a> | <a href="https://github.com/ekazakos/auditory-slow-fast">Code and Models</a> | <a href="https://ekazakos.github.io/auditoryslowfast/">Project Webpage</a> <b style="color:red;">[Outstanding Paper]</b>
-    </p>    
-
-    <h3><a href="https://play-fair.willprice.dev">Frame Attributions in Video Models</a></h3>
-    <a href="https://play-fair.willprice.dev"><img src="./PlayFair.png"/></a>
-    <p><a href="https://youtu.be/hBkT_5C7LMQ">Teaser Video </a> | <a href="https://github.com/willprice/play-fair/">Code</a></p>
-    <p>Play Fair: Frame Attributions in Video Models. W Price, D Damen. ACCV (2020). <a href="https://arxiv.org/abs/2011.12372">ArXiv Preprint</a> | <a href="https://play-fair.willprice.dev">Project Details</a> | <a href="https://openaccess.thecvf.com/content/ACCV2020/html/Price_Play_Fair_Frame_Contributions_in_Video_Models_ACCV_2020_paper.html">CVF</a> | <a href="https://openaccess.thecvf.com/content/ACCV2020/papers/Price_Play_Fair_Frame_Contributions_in_Video_Models_ACCV_2020_paper.pdf">CVF PDF</a>
+<article class="project-card">
+  <h3 class="project-title"><a href="https://arxiv.org/abs/2110.12812">Domain Adaptation in Video Retrieval</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://arxiv.org/abs/2110.12812"><img src="./Jonny2021.png"/></a>
+    </div>
+    <div class="project-details">
+      <p>Domain Adaptation in Multi-View Embedding for Cross-Modal Video Retrieval. J Munro, M Wray, D Larlus, G Csurka, D Damen. ArXiv (2021). <a href="https://arxiv.org/abs/2110.12812">ArXiv Paper</a>
     </p>
+    </div>
+  </div>
+</article>
 
-    <h3><a href="https://tobyperrett.github.io/contextagnosticweb/">MetaLearning with Context-Agnostic Initialisation</a></h3>
-<a href="https://tobyperrett.github.io/contextagnosticweb/"><img src="./ContextAgnostic.png"/></a>
-    <p><a href="https://youtu.be/SrksZ-motho">Talk Video</a></p>
-    <p>MetaLearning with Context-Agnostic Initialisation. T Perrett, A Masullo, T Burghardt, M Mirmehdi, D Damen. ACCV (2020). <a href="https://arxiv.org/abs/2007.14658">ArXiv Preprint</a> | <a href="https://openaccess.thecvf.com/content/ACCV2020/html/Perrett_Meta-Learning_with_Context-Agnostic_Initialisations_ACCV_2020_paper.html">CVF</a> | <a href="https://openaccess.thecvf.com/content/ACCV2020/papers/Perrett_Meta-Learning_with_Context-Agnostic_Initialisations_ACCV_2020_paper.pdf">CVF PDF </a> | <a href="https://tobyperrett.github.io/contextagnosticweb/">Project Details</a>
+<article class="project-card">
+  <h3 class="project-title"><a href="https://mwray.github.io/SSVR/">Semantic Similarity in Video Retrieval</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://mwray.github.io/SSVR/"><img src="./SSR.png"/></a>
+    </div>
+    <div class="project-details">
+      <p>On Semantic Similarity in Video Retrieval. M Wray, H Doughty, D Damen. CVPR (2021). <a href="https://openaccess.thecvf.com/content/CVPR2021/papers/Wray_On_Semantic_Similarity_in_Video_Retrieval_CVPR_2021_paper.pdf">CVF PDF</a> | <a href="https://arxiv.org/abs/2103.10095">ArXiv Preprint</a> | <a href="https://mwray.github.io/SSVR/">Project Webpage</a> | <a href="https://youtu.be/pS9qa_B771I">Video</a>
     </p>
+    </div>
+  </div>
+</article>
 
-
-
-
-    <h3><a href="https://hazeldoughty.github.io/Papers/ActionModifiers/">Action Modifiers: Learning from Adverbs in Instructional Videos</a></h3>
-    <a href="https://hazeldoughty.github.io/Papers/ActionModifiers/"><img src="./Adverbs-concept.png"/></a>
-<p><a href="https://youtu.be/rajo0x7WF-c" target="_blank">Video</a>, <a href="https://hazeldoughty.github.io/Papers/ActionModifiers/talk.mp4">Talk Video </a></p>
-    <p>Action Modifiers: Learning from Adverbs in Instructional Videos. H Doughty, I Laptev, W Mayol-Cuevas, D Damen. CVPR (2020). <a href="https://arxiv.org/abs/1912.06617">ArXiv Preprint</a>, <a href="http://openaccess.thecvf.com/content_CVPR_2020/papers/Doughty_Action_Modifiers_Learning_From_Adverbs_in_Instructional_Videos_CVPR_2020_paper.pdf">CVF PDF</a>, <a href="https://hazeldoughty.github.io/Papers/ActionModifiers/">Project Details</a>
+<article class="project-card">
+  <h3 class="project-title"><a href="https://tobyperrett.github.io/trxweb/">Temporal-Relational CrossTransformers</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://tobyperrett.github.io/trxweb/"><img src="./TRX.png"/></a>
+    </div>
+    <div class="project-details">
+      <p>Temporal-Relational CrossTransformers for Few-Shot Action Recognition. T Perrett, A Masullo, T Burghardt, M Mirmehdi, D Damen. CVPR (2021). <a href="https://openaccess.thecvf.com/content/CVPR2021/papers/Perrett_Temporal-Relational_CrossTransformers_for_Few-Shot_Action_Recognition_CVPR_2021_paper.pdf">CVF PDF</a> | <a href="https://arxiv.org/abs/2101.06184">ArXiv Preprint</a> | <a href="https://github.com/tobyperrett/trx">Code and Model</a> | <a href="https://tobyperrett.github.io/trxweb/">Project Webpage</a>
     </p>
+    </div>
+  </div>
+</article>
 
-    <h3><a href="https://jonmun.github.io/mmsada/">Multi-Modal Domain Adaptation for Fine-Grained Action Recognition</a></h3>
-    <a href="https://jonmun.github.io/mmsada/"><img src="./MMSADA.png"/></a>
-<p><a href="https://youtu.be/qgd-DBgf-S0" target="_blank">Video</a>, <a href="https://www.youtube.com/watch?v=ldbPbXYQ5Js&feature=emb_logo">Oral Presentation Video</a></p>
-    <p>Multi-modal Domain Adaptation for Fine-grained Action Recognition. J Munro, Dima Damen. CVPR (2020). <a href="https://arxiv.org/abs/2001.09691">ArXiv Preprint</a>, <a href="http://openaccess.thecvf.com/content_CVPR_2020/papers/Munro_Multi-Modal_Domain_Adaptation_for_Fine-Grained_Action_Recognition_CVPR_2020_paper.pdf">CVF PDF</a>, <a href="https://jonmun.github.io/mmsada/">Project Details</a>, <a href="https://github.com/jonmun/MM-SADA-code">Code</a>
+<article class="project-card">
+  <h3 class="project-title"><a href="https://ekazakos.github.io/auditoryslowfast/">Slow-Fast Auditory Streams</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://ekazakos.github.io/auditoryslowfast/"><img src="./ICASSP2021.png"/></a>
+    </div>
+    <div class="project-details">
+      <p>Slow-Fast Auditory Streams For Audio Recognition. E Kazakos, A Nagrani, A Zisserman, D Damen. ICASSP (2021). <a href="https://arxiv.org/abs/2103.03516">ArXiv Preprint</a> | <a href="https://ieeexplore.ieee.org/document/9413376">IEEE PDF</a> | <a href="https://github.com/ekazakos/auditory-slow-fast">Code and Models</a> | <a href="https://ekazakos.github.io/auditoryslowfast/">Project Webpage</a> <span class="award">[Outstanding Paper]</span>
     </p>
+    </div>
+  </div>
+</article>
 
-    <h3><a href="https://video-reversal.willprice.dev">Retro-Actions</a></h3>
-    <a href="https://video-reversal.willprice.dev"><img src="./Retro.png"/></a>
-<p><a href="https://www.youtube.com/watch?v=yuhucAhy8yI" target="_blank">Video</a></p>
-    <p>Retro-Actions: Learning 'Close' by Time-Reversing 'Open' Videos. W Price, Dima Damen. ICCV Workshop (2019). <a href="https://arxiv.org/abs/1909.09422">ArXiv Preprint</a>, <a href="https://video-reversal.willprice.dev">Project Details</a>
+<article class="project-card">
+  <h3 class="project-title"><a href="https://play-fair.willprice.dev">Frame Attributions in Video Models</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://play-fair.willprice.dev"><img src="./PlayFair.png"/></a>
+    </div>
+    <div class="project-details">
+      <p><a href="https://youtu.be/hBkT_5C7LMQ">Teaser Video </a> | <a href="https://github.com/willprice/play-fair/">Code</a></p>
+      <p>Play Fair: Frame Attributions in Video Models. W Price, D Damen. ACCV (2020). <a href="https://arxiv.org/abs/2011.12372">ArXiv Preprint</a> | <a href="https://play-fair.willprice.dev">Project Details</a> | <a href="https://openaccess.thecvf.com/content/ACCV2020/html/Price_Play_Fair_Frame_Contributions_in_Video_Models_ACCV_2020_paper.html">CVF</a> | <a href="https://openaccess.thecvf.com/content/ACCV2020/papers/Price_Play_Fair_Frame_Contributions_in_Video_Models_ACCV_2020_paper.pdf">CVF PDF</a>
     </p>
+    </div>
+  </div>
+</article>
 
-    <h3><a href="https://mwray.github.io/FGAR/">Fine-Grained Action Retrieval</a></h3>
-    <a href="https://mwray.github.io/FGAR/"><img src="./Fine-grained/main_fig.png"/></a>
-<p><a href="https://youtu.be/FLSlRQBFow0" target="_blank">Video</a></p>
-    <p>Fine-Grained Action Retrieval through Multiple Parts-of-Speech Embeddings. Michael Wray, Diane Larlus, Gabriela Csurka, Dima Damen. ICCV (2019). <a href="http://openaccess.thecvf.com/content_ICCV_2019/papers/Wray_Fine-Grained_Action_Retrieval_Through_Multiple_Parts-of-Speech_Embeddings_ICCV_2019_paper.pdf">CVF PDF</a>, <a href="https://arxiv.org/abs/1908.03477">ArXiv Preprint</a>, <a href="https://mwray.github.io/FGAR/">Project Details</a>
+<article class="project-card">
+  <h3 class="project-title"><a href="https://tobyperrett.github.io/contextagnosticweb/">MetaLearning with Context-Agnostic Initialisation</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://tobyperrett.github.io/contextagnosticweb/"><img src="./ContextAgnostic.png"/></a>
+    </div>
+    <div class="project-details">
+      <p><a href="https://youtu.be/SrksZ-motho">Talk Video</a></p>
+      <p>MetaLearning with Context-Agnostic Initialisation. T Perrett, A Masullo, T Burghardt, M Mirmehdi, D Damen. ACCV (2020). <a href="https://arxiv.org/abs/2007.14658">ArXiv Preprint</a> | <a href="https://openaccess.thecvf.com/content/ACCV2020/html/Perrett_Meta-Learning_with_Context-Agnostic_Initialisations_ACCV_2020_paper.html">CVF</a> | <a href="https://openaccess.thecvf.com/content/ACCV2020/papers/Perrett_Meta-Learning_with_Context-Agnostic_Initialisations_ACCV_2020_paper.pdf">CVF PDF </a> | <a href="https://tobyperrett.github.io/contextagnosticweb/">Project Details</a>
     </p>
+    </div>
+  </div>
+</article>
 
-    <h3><a href="https://ekazakos.github.io/TBN/">Audio-Visual Temporal Binding for Egocentric Action Recognition</a></h3>
-    <a href="https://ekazakos.github.io/TBN/"><img src="./TBN/mainFig.png"/></a>
-<p><a href="https://www.youtube.com/watch?v=nhUoCbJ3_IQ&feature=youtu.be">Talk Video</a>,  <a href="https://youtu.be/VzoaKsDvv1o" target="_blank">Video</a></p>
-    <p>EPIC-Fusion: Audio-Visual Temporal Binding for Egocentric Action Recognition. Evangelos Kazakos, Arsha Nagrani, Andrew Zisserman, Dima Damen. ICCV (2019). <a href="https://ekazakos.github.io/TBN/">Project Details</a>, <a href="http://openaccess.thecvf.com/content_ICCV_2019/papers/Kazakos_EPIC-Fusion_Audio-Visual_Temporal_Binding_for_Egocentric_Action_Recognition_ICCV_2019_paper.pdf">CVF PDF</a>, <a href="https://arxiv.org/abs/1908.08498">Arxiv Preprint</a>
+<article class="project-card">
+  <h3 class="project-title"><a href="https://hazeldoughty.github.io/Papers/ActionModifiers/">Action Modifiers: Learning from Adverbs in Instructional Videos</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://hazeldoughty.github.io/Papers/ActionModifiers/"><img src="./Adverbs-concept.png"/></a>
+    </div>
+    <div class="project-details">
+      <p><a href="https://youtu.be/rajo0x7WF-c" target="_blank">Video</a>, <a href="https://hazeldoughty.github.io/Papers/ActionModifiers/talk.mp4">Talk Video </a></p>
+      <p>Action Modifiers: Learning from Adverbs in Instructional Videos. H Doughty, I Laptev, W Mayol-Cuevas, D Damen. CVPR (2020). <a href="https://arxiv.org/abs/1912.06617">ArXiv Preprint</a>, <a href="http://openaccess.thecvf.com/content_CVPR_2020/papers/Doughty_Action_Modifiers_Learning_From_Adverbs_in_Instructional_Videos_CVPR_2020_paper.pdf">CVF PDF</a>, <a href="https://hazeldoughty.github.io/Papers/ActionModifiers/">Project Details</a>
     </p>
+    </div>
+  </div>
+</article>
 
-    <h3><a href="https://mwray.github.io/MVOL/">Learning Visual Actions Using Multiple Verb-Only Labels</a></h3>
-    <a href="https://mwray.github.io/MVOL/"><img src="./Unequivocal/dilemma.png" /></a>
-<p><a href="https://www.youtube.com/watch?v=GEJRi5etiaE" target="_blank">Video</a></p>
-    <p>Learning Visual Actions Using Multiple Verb-Only Labels. M Wray, D Damen. BMVC (2019). <a href="https://arxiv.org/abs/1907.11117">ArXiv Preprint</a>, <a href="https://mwray.github.io/MVOL/">Project Details</a>
+<article class="project-card">
+  <h3 class="project-title"><a href="https://jonmun.github.io/mmsada/">Multi-Modal Domain Adaptation for Fine-Grained Action Recognition</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://jonmun.github.io/mmsada/"><img src="./MMSADA.png"/></a>
+    </div>
+    <div class="project-details">
+      <p><a href="https://youtu.be/qgd-DBgf-S0" target="_blank">Video</a>, <a href="https://www.youtube.com/watch?v=ldbPbXYQ5Js&feature=emb_logo">Oral Presentation Video</a></p>
+      <p>Multi-modal Domain Adaptation for Fine-grained Action Recognition. J Munro, Dima Damen. CVPR (2020). <a href="https://arxiv.org/abs/2001.09691">ArXiv Preprint</a>, <a href="http://openaccess.thecvf.com/content_CVPR_2020/papers/Munro_Multi-Modal_Domain_Adaptation_for_Fine-Grained_Action_Recognition_CVPR_2020_paper.pdf">CVF PDF</a>, <a href="https://jonmun.github.io/mmsada/">Project Details</a>, <a href="https://github.com/jonmun/MM-SADA-code">Code</a>
     </p>
+    </div>
+  </div>
+</article>
+      </div>
 
-    <h3><a href="https://tobyperrett.github.io/ddlstmweb/index.html">DDLSTM: Dual-Domain LSTM</a></h3>
-    <a href="https://tobyperrett.github.io/ddlstmweb/index.html"><img src="intro_DDLSTM.jpg"/></a>
-   <p><a href="https://youtu.be/8MtC6X4w4jE" target="_blank">Video</a></p> 
-    <p> DDLSTM: Dual-Domain LSTM for Cross-Dataset Action Recognition. T Perrett and D Damen. CVPR (2019). <a href="https://tobyperrett.github.io/ddlstmweb/main.pdf">pdf preprint</a>, <a href="https://arxiv.org/abs/1904.08634">Arxiv</a> <a href="https://tobyperrett.github.io/ddlstmweb/index.html">Project Details</a></p>
+      <template id="older-projects-template">
+<article class="project-card">
+  <h3 class="project-title"><a href="https://video-reversal.willprice.dev">Retro-Actions</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://video-reversal.willprice.dev"><img src="./Retro.png"/></a>
+    </div>
+    <div class="project-details">
+      <p><a href="https://www.youtube.com/watch?v=yuhucAhy8yI" target="_blank">Video</a></p>
+      <p>Retro-Actions: Learning 'Close' by Time-Reversing 'Open' Videos. W Price, Dima Damen. ICCV Workshop (2019). <a href="https://arxiv.org/abs/1909.09422">ArXiv Preprint</a>, <a href="https://video-reversal.willprice.dev">Project Details</a>
+    </p>
+    </div>
+  </div>
+</article>
 
-    <h3><a href="./TheProsandCons/index.html">The Pros and Cons: Rank-Aware Attention Modules</a></h3>
-    <a href="./TheProsandCons/index.html"><img src="./TheProsandCons/concept.png"/></a>
-   <p><a href="./TheProsandCons/teaser.mp4">Teaser Video</a></p>
-   <p><a href="https://youtu.be/ILvowKqiALU" target="_blank">Results Video</a></p> 
-    <p> The Pros and Cons: Rank-aware Temporal Attention for Skill Determination in Long Videos. H Doughty, W Mayol-Cuevas, D Damen. CVPR (2019). <a href="./TheProsandCons/TheProsandCons.pdf">pdf preprint</a>, <a href="https://arxiv.org/abs/1812.05538">Arxiv</a>, <a href="./TheProsandCons/index.html">Project Details</a></p>
-    
-    <h3><a href="./single_timestamps/index.html">Action Recognition from Single Timestamps</a></h3>
-    <a href="./single_timestamps/index.html"><img src="./single_timestamps/intro2.png"/></a>
-   <p><a href="https://youtu.be/K_R3MPvcJhc">Results Video</a></p> 
-    <p> Action Recognition from Single Timestamp Supervision in Untrimmed Videos. D Moltisanti, S Fidler and D Damen. CVPR (2019). <a href="single_timestamps/paper/Action_Recognition_with_Single_Timestamp_Supervision__CVPR_.pdf">pdf preprint</a>, <a href="single_timestamps/index.html">Project Details</a></p>
+<article class="project-card">
+  <h3 class="project-title"><a href="https://mwray.github.io/FGAR/">Fine-Grained Action Retrieval</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://mwray.github.io/FGAR/"><img src="./Fine-grained/main_fig.png"/></a>
+    </div>
+    <div class="project-details">
+      <p><a href="https://youtu.be/FLSlRQBFow0" target="_blank">Video</a></p>
+      <p>Fine-Grained Action Retrieval through Multiple Parts-of-Speech Embeddings. Michael Wray, Diane Larlus, Gabriela Csurka, Dima Damen. ICCV (2019). <a href="http://openaccess.thecvf.com/content_ICCV_2019/papers/Wray_Fine-Grained_Action_Retrieval_Through_Multiple_Parts-of-Speech_Embeddings_ICCV_2019_paper.pdf">CVF PDF</a>, <a href="https://arxiv.org/abs/1908.03477">ArXiv Preprint</a>, <a href="https://mwray.github.io/FGAR/">Project Details</a>
+    </p>
+    </div>
+  </div>
+</article>
 
-    <h3><a href="https://sites.google.com/view/epic-tent">Tent Assembly Egocentric Dataset</a></h3>
-    <a href="https://sites.google.com/view/epic-tent"><img src="./epic-tent.png"/></a>
-   <p><a href="https://youtu.be/MGqT6J6JJ4I">Video</a></p> 
-    <p>(2021) B Sullivan, C Ludwig, <u>D Damen</u>, W Mayol-Cuevas, I Gilchrist. Look-Ahead Fixations During Visuomotor Behavior: Evidence from Assembling a Camping Tent. Journal of Vision 21(3):13. <a href="https://jov.arvojournals.org/article.aspx?articleid=2772371">PDF</a></p>
-    <p> EPIC-Tent: An Egocentric Video Dataset for Camping Tent Assembly. Y Jang, B Sullivan, C Ludwig, I.D. Gilchrist, D Damen and W Mayol-Cuevas. ICCV Workshops (2019). <a href="https://openaccess.thecvf.com/content_ICCVW_2019/papers/EPIC/Jang_EPIC-Tent_An_Egocentric_Video_Dataset_for_Camping_Tent_Assembly_ICCVW_2019_paper.pdf">pdf</a>, <a href="https://sites.google.com/view/epic-tent">Project Details</a>, <a href="https://data.bris.ac.uk/data/dataset/2ite3tu1u53n42hjfh3886sa86">Dataset</a>, <a href="https://github.com/youngkyoonjang/EPIC_Tent2019">Annotations</a></p>
-    
+<article class="project-card">
+  <h3 class="project-title"><a href="https://ekazakos.github.io/TBN/">Audio-Visual Temporal Binding for Egocentric Action Recognition</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://ekazakos.github.io/TBN/"><img src="./TBN/mainFig.png"/></a>
+    </div>
+    <div class="project-details">
+      <p><a href="https://www.youtube.com/watch?v=nhUoCbJ3_IQ&feature=youtu.be">Talk Video</a>,  <a href="https://youtu.be/VzoaKsDvv1o" target="_blank">Video</a></p>
+      <p>EPIC-Fusion: Audio-Visual Temporal Binding for Egocentric Action Recognition. Evangelos Kazakos, Arsha Nagrani, Andrew Zisserman, Dima Damen. ICCV (2019). <a href="https://ekazakos.github.io/TBN/">Project Details</a>, <a href="http://openaccess.thecvf.com/content_ICCV_2019/papers/Kazakos_EPIC-Fusion_Audio-Visual_Temporal_Binding_for_Egocentric_Action_Recognition_ICCV_2019_paper.pdf">CVF PDF</a>, <a href="https://arxiv.org/abs/1908.08498">Arxiv Preprint</a>
+    </p>
+    </div>
+  </div>
+</article>
 
-    <h3><a href="http://epic-kitchens.github.io">Scaling Egocentric Vision: EPIC-KITCHENS 2018</a></h3>
-          <table><tr><td width="40%">  <a href="http://epic-kitchens.github.io"><video autoplay muted loop width="100%">
+<article class="project-card">
+  <h3 class="project-title"><a href="https://mwray.github.io/MVOL/">Learning Visual Actions Using Multiple Verb-Only Labels</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://mwray.github.io/MVOL/"><img src="./Unequivocal/dilemma.png"/></a>
+    </div>
+    <div class="project-details">
+      <p><a href="https://www.youtube.com/watch?v=GEJRi5etiaE" target="_blank">Video</a></p>
+      <p>Learning Visual Actions Using Multiple Verb-Only Labels. M Wray, D Damen. BMVC (2019). <a href="https://arxiv.org/abs/1907.11117">ArXiv Preprint</a>, <a href="https://mwray.github.io/MVOL/">Project Details</a>
+    </p>
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="https://tobyperrett.github.io/ddlstmweb/index.html">DDLSTM: Dual-Domain LSTM</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://tobyperrett.github.io/ddlstmweb/index.html"><img src="intro_DDLSTM.jpg"/></a>
+    </div>
+    <div class="project-details">
+      <p><a href="https://youtu.be/8MtC6X4w4jE" target="_blank">Video</a></p>
+      <p> DDLSTM: Dual-Domain LSTM for Cross-Dataset Action Recognition. T Perrett and D Damen. CVPR (2019). <a href="https://tobyperrett.github.io/ddlstmweb/main.pdf">pdf preprint</a>, <a href="https://arxiv.org/abs/1904.08634">Arxiv</a> <a href="https://tobyperrett.github.io/ddlstmweb/index.html">Project Details</a></p>
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="./TheProsandCons/index.html">The Pros and Cons: Rank-Aware Attention Modules</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="./TheProsandCons/index.html"><img src="./TheProsandCons/concept.png"/></a>
+    </div>
+    <div class="project-details">
+      <p><a href="./TheProsandCons/teaser.mp4">Teaser Video</a></p>
+      <p><a href="https://youtu.be/ILvowKqiALU" target="_blank">Results Video</a></p>
+      <p> The Pros and Cons: Rank-aware Temporal Attention for Skill Determination in Long Videos. H Doughty, W Mayol-Cuevas, D Damen. CVPR (2019). <a href="./TheProsandCons/TheProsandCons.pdf">pdf preprint</a>, <a href="https://arxiv.org/abs/1812.05538">Arxiv</a>, <a href="./TheProsandCons/index.html">Project Details</a></p>
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="./single_timestamps/index.html">Action Recognition from Single Timestamps</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="./single_timestamps/index.html"><img src="./single_timestamps/intro2.png"/></a>
+    </div>
+    <div class="project-details">
+      <p><a href="https://youtu.be/K_R3MPvcJhc">Results Video</a></p>
+      <p> Action Recognition from Single Timestamp Supervision in Untrimmed Videos. D Moltisanti, S Fidler and D Damen. CVPR (2019). <a href="single_timestamps/paper/Action_Recognition_with_Single_Timestamp_Supervision__CVPR_.pdf">pdf preprint</a>, <a href="single_timestamps/index.html">Project Details</a></p>
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="https://sites.google.com/view/epic-tent">Tent Assembly Egocentric Dataset</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="https://sites.google.com/view/epic-tent"><img src="./epic-tent.png"/></a>
+    </div>
+    <div class="project-details">
+      <p><a href="https://youtu.be/MGqT6J6JJ4I">Video</a></p>
+      <p>(2021) B Sullivan, C Ludwig, <u>D Damen</u>, W Mayol-Cuevas, I Gilchrist. Look-Ahead Fixations During Visuomotor Behavior: Evidence from Assembling a Camping Tent. Journal of Vision 21(3):13. <a href="https://jov.arvojournals.org/article.aspx?articleid=2772371">PDF</a></p>
+      <p> EPIC-Tent: An Egocentric Video Dataset for Camping Tent Assembly. Y Jang, B Sullivan, C Ludwig, I.D. Gilchrist, D Damen and W Mayol-Cuevas. ICCV Workshops (2019). <a href="https://openaccess.thecvf.com/content_ICCVW_2019/papers/EPIC/Jang_EPIC-Tent_An_Egocentric_Video_Dataset_for_Camping_Tent_Assembly_ICCVW_2019_paper.pdf">pdf</a>, <a href="https://sites.google.com/view/epic-tent">Project Details</a>, <a href="https://data.bris.ac.uk/data/dataset/2ite3tu1u53n42hjfh3886sa86">Dataset</a>, <a href="https://github.com/youngkyoonjang/EPIC_Tent2019">Annotations</a></p>
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="http://epic-kitchens.github.io">Scaling Egocentric Vision: EPIC-KITCHENS 2018</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="http://epic-kitchens.github.io"><video autoplay muted loop playsinline>
           <source src="https://epic-kitchens.github.io/static/videos/04x04_vp9.webm" type="video/webm">
           <source src="https://epic-kitchens.github.io/static/videos/04x04_h265_720.mp4" type="video/mp4">
           <source src="https://epic-kitchens.github.io/static/videos/04x04_h264_720.mp4" type="video/mp4">
           Sorry, we cannot display the EPIC-Kitchens 2018 video wall as
           your browser doesn't support HTML5 video.
-              </video></a></td><td valign="top">
-        <p><a href="https://youtu.be/Dj6Y3H0ubDw">Video</a></p>
-    <p>Scaling Egocentric Vision: The EPIC-KITCHENS Dataset. D Damen, H Doughty, G Farinella, S Fidler, A Furnari, E Kazakos, D Moltisanti, J Munro, T Perrett, W Price, M Wray. ECCV (2018). <a href="http://epic-kitchens.github.io">Webpage</a> | <a href="http://epic-kitchens.github.io">Dataset</a> | <a href="https://arxiv.org/abs/1804.02748">arxiv</a>
+              </video></a>
+    </div>
+    <div class="project-details">
+      <p><a href="https://youtu.be/Dj6Y3H0ubDw">Video</a></p>
+      <p>Scaling Egocentric Vision: The EPIC-KITCHENS Dataset. D Damen, H Doughty, G Farinella, S Fidler, A Furnari, E Kazakos, D Moltisanti, J Munro, T Perrett, W Price, M Wray. ECCV (2018). <a href="http://epic-kitchens.github.io">Webpage</a> | <a href="http://epic-kitchens.github.io">Dataset</a> | <a href="https://arxiv.org/abs/1804.02748">arxiv</a>
     </p>
-              <p>An Evaluation of Action Recognition Models on EPIC-Kitchens. W Price, D Damen. Arxiv (2019)  <a href="https://arxiv.org/abs/1908.00867">Arxiv</a> | <a href="https://github.com/epic-kitchens/action-models">Github</a> | <a href="EPICModels/price_epic_models2019.pdf">PDF</a></p>
-              </td></tr></table>
-    
-    <h3><a href="./Skill/">Skill Determination in Video</a></h3>
-    <a href="./Skill/"><img src="./Skill/concept.png" /></a>
-   <p><a href="https://youtu.be/GO5pBQA5PhI">Video</a></p> 
-    <p>Who's Better? Who's Best? Pairwise Deep Ranking for Skill Determination. H Doughty, D Damen, W Mayol-Cuevas. CVPR (2018). <a href="Skill/whos_better_whos_best.pdf">PDF</a> | <a href="https://arxiv.org/abs/1703.09913">arxiv</a> | <a href="https://github.com/hazeld/EPIC-Skills2018">Dataset</a>
-    </p>
-    
+      <p>An Evaluation of Action Recognition Models on EPIC-Kitchens. W Price, D Damen. Arxiv (2019)  <a href="https://arxiv.org/abs/1908.00867">Arxiv</a> | <a href="https://github.com/epic-kitchens/action-models">Github</a> | <a href="EPICModels/price_epic_models2019.pdf">PDF</a></p>
+    </div>
+  </div>
+</article>
 
-    <h3><a href="./ActionCompletion/">Action Completion: A Temporal Model for Moment Detection</a></h3>
-    <a href="ActionCompletion/"><img src="ActionCompletion/ActionCompletionDetectionIntro.png" /></a>
-<p>Weakly-Supervised Completion Moment Detection using Temporal Attention. F Heidarivincheh, M Mirmehdi, D Damen. ICCV Workshop on Human Behaviour Understanding. <a href="https://arxiv.org/abs/1910.09920">Arxiv</a> | <a href="http://openaccess.thecvf.com/content_ICCVW_2019/papers/HBU/Heidarivincheh_Weakly-Supervised_Completion_Moment_Detection_using_Temporal_Attention_ICCVW_2019_paper.pdf">CVF PDF</a>, Oct 2019.</p>
-   <p><a href="https://youtu.be/Hrxehk3Sutc">Video2018</a>, <a href="https://youtu.be/iBdW-kVKMds">Video2016</a></p> 
-    <p>Action Completion: A Temporal Model for Moment Detection. F Heidarivincheh, M Mirmehdi, D Damen. British Machine Vision Conference (BMVC), Sep 2018. <a href="https://arxiv.org/abs/1805.06749">Arxiv PDF</a> | <a href="https://github.com/FarnooshHeidari/CompletionDetection">Dataset</a> </p>
-    <p>Beyond Action Recognition: Action Completion in RGB-D Data. F Heidarivincheh, M Mirmehdi, D Damen. British Machine Vision Conference (BMVC), Sep 2016.
+<article class="project-card">
+  <h3 class="project-title"><a href="./Skill/">Skill Determination in Video</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="./Skill/"><img src="./Skill/concept.png"/></a>
+    </div>
+    <div class="project-details">
+      <p><a href="https://youtu.be/GO5pBQA5PhI">Video</a></p>
+      <p>Who's Better? Who's Best? Pairwise Deep Ranking for Skill Determination. H Doughty, D Damen, W Mayol-Cuevas. CVPR (2018). <a href="Skill/whos_better_whos_best.pdf">PDF</a> | <a href="https://arxiv.org/abs/1703.09913">arxiv</a> | <a href="https://github.com/hazeld/EPIC-Skills2018">Dataset</a>
+    </p>
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="./ActionCompletion/">Action Completion: A Temporal Model for Moment Detection</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="ActionCompletion/"><img src="ActionCompletion/ActionCompletionDetectionIntro.png"/></a>
+    </div>
+    <div class="project-details">
+      <p>Weakly-Supervised Completion Moment Detection using Temporal Attention. F Heidarivincheh, M Mirmehdi, D Damen. ICCV Workshop on Human Behaviour Understanding. <a href="https://arxiv.org/abs/1910.09920">Arxiv</a> | <a href="http://openaccess.thecvf.com/content_ICCVW_2019/papers/HBU/Heidarivincheh_Weakly-Supervised_Completion_Moment_Detection_using_Temporal_Attention_ICCVW_2019_paper.pdf">CVF PDF</a>, Oct 2019.</p>
+      <p><a href="https://youtu.be/Hrxehk3Sutc">Video2018</a>, <a href="https://youtu.be/iBdW-kVKMds">Video2016</a></p>
+      <p>Action Completion: A Temporal Model for Moment Detection. F Heidarivincheh, M Mirmehdi, D Damen. British Machine Vision Conference (BMVC), Sep 2018. <a href="https://arxiv.org/abs/1805.06749">Arxiv PDF</a> | <a href="https://github.com/FarnooshHeidari/CompletionDetection">Dataset</a> </p>
+      <p>Beyond Action Recognition: Action Completion in RGB-D Data. F Heidarivincheh, M Mirmehdi, D Damen. British Machine Vision Conference (BMVC), Sep 2016.
      <a href="./ActionCompletion/ActionCompletion_BMVC2016.pdf">pdf</a> | <a href="./ActionCompletion/ActionCompletion_BMVC2016_abstract.pdf">abstract</a> |
       <a href="http://dx.doi.org/10.5523/bris.66qry08cv1fj1eunwxwob3fjz">Dataset</a>
     </p>
-    
-    <h3><a href="./Routine/">Human Routine Modelling and Change Detection</a></h3>
-    <a href="./Routine/"><img src="./Routine/kitchenDataset.png" /></a>
-    <p>Human Routine Change Detection using Bayesian Modelling. Y Xu, D Damen. ICPR (2018). <a href="Routine/ICPR18_XuDamen.pdf">PDF</a>
-    </p>
-    <p>Unsupervised Long-Term Routine Modelling using Dynamic Bayesian Networks. Y Xu, D Bull, D Damen. DICTA (2017). <a href="Routine/DICTA17_XuBullDamen.pdf">PDF</a></p>
+    </div>
+  </div>
+</article>
 
-    
-    <h3><a href="./Trespass/">Trespassing the Boundaries of Object Interactions</a></h3>
-    <a href="./Trespass/"><img src="./Trespass/Overview.png" /></a>
-   <p><a href="https://youtu.be/mWr8JJDgA3w">Video</a></p> 
-    <p>Trespassing the Boundaries: Labeling Temporal Bounds for Object Interactions in Egocentric Video. D Moltisanti, M Wray, W Mayol-Cuevas, D Damen. International Conference on Computer Vision (ICCV), 2017. <a href="./Trespass/trespassingBoundariesLabeling.pdf">pdf</a> (camera ready) | <a href="https://arxiv.org/abs/1703.09026">arxiv</a>
+<article class="project-card">
+  <h3 class="project-title"><a href="./Routine/">Human Routine Modelling and Change Detection</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="./Routine/"><img src="./Routine/kitchenDataset.png"/></a>
+    </div>
+    <div class="project-details">
+      <p>Human Routine Change Detection using Bayesian Modelling. Y Xu, D Damen. ICPR (2018). <a href="Routine/ICPR18_XuDamen.pdf">PDF</a>
     </p>
-    
-    <h3><a href="./SEMBED/">Semantic Embedding for Egocentric Actions</a></h3>
-    <a href="./SEMBED/"><img src="./SEMBED/Overview2.png" /></a>
-   <p><a href="http://youtu.be/6bDDTIJUuic">Video</a></p> 
-    <p>SEMBED: Semantic Embedding of Egocentric Action Videos. M Wray, D Moltisanti, W Mayol-Cuevas, D Damen. Egocentric Interaction, Perception and Computing (EPIC), European Conference on Computer Vision Workshops (ECCVW), Oct 2016.
+      <p>Unsupervised Long-Term Routine Modelling using Dynamic Bayesian Networks. Y Xu, D Bull, D Damen. DICTA (2017). <a href="Routine/DICTA17_XuBullDamen.pdf">PDF</a></p>
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="./Trespass/">Trespassing the Boundaries of Object Interactions</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="./Trespass/"><img src="./Trespass/Overview.png"/></a>
+    </div>
+    <div class="project-details">
+      <p><a href="https://youtu.be/mWr8JJDgA3w">Video</a></p>
+      <p>Trespassing the Boundaries: Labeling Temporal Bounds for Object Interactions in Egocentric Video. D Moltisanti, M Wray, W Mayol-Cuevas, D Damen. International Conference on Computer Vision (ICCV), 2017. <a href="./Trespass/trespassingBoundariesLabeling.pdf">pdf</a> (camera ready) | <a href="https://arxiv.org/abs/1703.09026">arxiv</a>
+    </p>
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="./SEMBED/">Semantic Embedding for Egocentric Actions</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <a href="./SEMBED/"><img src="./SEMBED/Overview2.png"/></a>
+    </div>
+    <div class="project-details">
+      <p><a href="http://youtu.be/6bDDTIJUuic">Video</a></p>
+      <p>SEMBED: Semantic Embedding of Egocentric Action Videos. M Wray, D Moltisanti, W Mayol-Cuevas, D Damen. Egocentric Interaction, Perception and Computing (EPIC), European Conference on Computer Vision Workshops (ECCVW), Oct 2016.
      <a href="./SEMBED/ECCVW2016SEMBED.pdf">pdf</a> | <a href="BEOID">Dataset</a>
     </p>
-      
-    
+    </div>
+  </div>
+</article>
 
-    <h3><a href="You-Do-I-Learn">You-Do, I-Learn</a></h3>
-    <img src="YDIL.png" />
-    <p><a href="http://www.youtube.com/watch?v=vUeRJmwm7DA">Video1 (2014)</a>, <a href="https://www.youtube.com/watch?v=USFaDjXkPfs">Video2 (2017)</a></p>
-    <p>Automated capture and delivery of assistive task guidance with an eyewear computer: The GlaciAR system. T Leelasawassuk, D Damen, W Mayol-Cuevas. Augmented Human, Mar 2017
+<article class="project-card">
+  <h3 class="project-title"><a href="You-Do-I-Learn">You-Do, I-Learn</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <img src="YDIL.png"/>
+    </div>
+    <div class="project-details">
+      <p><a href="http://www.youtube.com/watch?v=vUeRJmwm7DA">Video1 (2014)</a>, <a href="https://www.youtube.com/watch?v=USFaDjXkPfs">Video2 (2017)</a></p>
+      <p>Automated capture and delivery of assistive task guidance with an eyewear computer: The GlaciAR system. T Leelasawassuk, D Damen, W Mayol-Cuevas. Augmented Human, Mar 2017
     <a href="https://arxiv.org/abs/1701.02586">pdf</a></p>
-    <p>You-Do, I-Learn: Discovering Task Relevant Objects and their Modes of Interaction from Multi-User Egocentric Video. D Damen, T Leelasawassuk, O Haines, A Calway, W Mayol-Cuevas. British Machine Vision Conference (BMVC), Sep 2014.
+      <p>You-Do, I-Learn: Discovering Task Relevant Objects and their Modes of Interaction from Multi-User Egocentric Video. D Damen, T Leelasawassuk, O Haines, A Calway, W Mayol-Cuevas. British Machine Vision Conference (BMVC), Sep 2014.
       <a href="You-Do-I-Learn/Damen_BMVC2014.pdf">PDF</a> |
       <a href="You-Do-I-Learn/Damen_BMVC2014_abstract.pdf">Abstract</a> |
       <a href="BEOID">Dataset</a>
     </p>
-                
-    <p>Multi-user egocentric Online System for Unsupervised Assistance on Object Usage. D Damen, O Haines, T Leelasawassuk, A Calway, W Mayol-Cuevas. ECCV Workshop on Assistive Computer Vision and Robotics (ACVR), Sep 2014.
+      <p>Multi-user egocentric Online System for Unsupervised Assistance on Object Usage. D Damen, O Haines, T Leelasawassuk, A Calway, W Mayol-Cuevas. ECCV Workshop on Assistive Computer Vision and Robotics (ACVR), Sep 2014.
       <a href="You-Do-I-Learn/Damen_ACVR2014_prePrint.pdf">PDF Preprint</a>
     </p>
-    
-    <p class="projectPublication">Estimating Visual Attention from a Head Mounted IMU. T Leelasawassuk, D Damen, W Mayol-Cuevas. International Symposium on Wearable Computers (ISWC), Sep 2015.
+      <p class="projectPublication">Estimating Visual Attention from a Head Mounted IMU. T Leelasawassuk, D Damen, W Mayol-Cuevas. International Symposium on Wearable Computers (ISWC), Sep 2015.
       <a href="http://dx.doi.org/10.1145/2802083.2808394">PDF</a>
     </p>
+    </div>
+  </div>
+</article>
 
-    
-    <h3>DS-KCF: Depth-Based Real-Time Single Object Tracker</h3>
-    <img src="DSKCF.png" />
-    <p>
+<article class="project-card">
+  <h3 class="project-title">DS-KCF: Depth-Based Real-Time Single Object Tracker</h3>
+  <div class="project-body">
+    <div class="project-media">
+      <img src="DSKCF.png"/>
+    </div>
+    <div class="project-details">
+      <p>
       <a href="https://www.youtube.com/watch?v=yhT2PdN9BTw&amp;feature=youtu.be">Video 1</a> |
       <a href="https://www.youtube.com/watch?v=YoFMf2iARzA&amp;feature=youtu.be">Video 2</a> |
       <a href="http://data.bris.ac.uk/data/dataset/16vbnj3im1ygi1sh0yd0mt4lp0">Code</a>
     </p>
+      <p>Real-time RGB-D Tracking with Depth Scaling Kernelised Correlation Filters and Occlusion Handling. M Camplani, S Hannuna, M Mirmehdi, D Damen, L Tao, T Burghardt and A Paiement. British Machine Vision Conference (BMVC), Sep 2015. <a href="https://bmva-archive.org.uk/bmvc/2015/papers/paper145/paper145.pdf">PDF</a>.</p>
+    </div>
+  </div>
+</article>
 
-    <p>Real-time RGB-D Tracking with Depth Scaling Kernelised Correlation Filters and Occlusion Handling. M Camplani, S Hannuna, M Mirmehdi, D Damen, L Tao, T Burghardt and A Paiement. British Machine Vision Conference (BMVC), Sep 2015. <a href="https://bmva-archive.org.uk/bmvc/2015/papers/paper145/paper145.pdf">PDF</a>.</p>
-
-
-    <h3><a href="MultiObjDetector.htm">Real-time Learning and Detection of 3D Texture-minimal Objects</a></h3>
-    <img src="multiObj.png" />
-    <p><a href="https://www.youtube.com/watch?v=XGRzjAFO5Qs">Video</a> | <a href="MultiObjDetector_code.zip">Code</a></p>
-
-    
-    <p>Real-time Learning and Detection of 3D Texture-minimal Objects: A Scalable approach. D Damen, P Bunnun, A Calway, W Mayol-Cuevas. British Machine Vision Conference (BMVC), Sep 2012.      
+<article class="project-card">
+  <h3 class="project-title"><a href="MultiObjDetector.htm">Real-time Learning and Detection of 3D Texture-minimal Objects</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <img src="multiObj.png"/>
+    </div>
+    <div class="project-details">
+      <p><a href="https://www.youtube.com/watch?v=XGRzjAFO5Qs">Video</a> | <a href="MultiObjDetector_code.zip">Code</a></p>
+      <p>Real-time Learning and Detection of 3D Texture-minimal Objects: A Scalable approach. D Damen, P Bunnun, A Calway, W Mayol-Cuevas. British Machine Vision Conference (BMVC), Sep 2012.      
       <a href="bmvc2012_scalable_textureless.pdf">PDF</a> |
       <a href="bmvc2012_abstract.pdf">Abstract</a> |
       <a href="MultiObjDetector_code.zip">Code</a> |
       <a href="https://www.youtube.com/watch?v=4rPjN1mcKGc">Video</a>.
     </p>
-    
-    <p>Efficient Texture-less Object Detection for Augmented Reality Guidance. T Hodan, D Damen, W Mayol-Cuevas, J Matas. IEEE Int. Symposium on Mixed and Augmented Reality (ISMAR) Workshop on Visual Recognition and Retrieval for Mixed and Augmented Reality, Sep 2015.</p>
-                
+      <p>Efficient Texture-less Object Detection for Augmented Reality Guidance. T Hodan, D Damen, W Mayol-Cuevas, J Matas. IEEE Int. Symposium on Mixed and Augmented Reality (ISMAR) Workshop on Visual Recognition and Retrieval for Mixed and Augmented Reality, Sep 2015.</p>
+    </div>
+  </div>
+</article>
 
-    <h3>Egocentric Real-time Industrial Workflow</h3>
-    <img src="cognito.png" />
-    <p><a href="https://youtu.be/wqDNxhAKkNI">Video 1</a> | <a href="https://www.youtube.com/watch?v=XGRzjAFO5Qs">Video 2</a></p>
-    
-    <p>Cognitive Learning, Monitoring and Assistance of Industrial Workflows Using Egocentric Sensor Networks. G Bleser, D Damen, A Behera, et al. PLOSONE, June 2015
+<article class="project-card">
+  <h3 class="project-title">Egocentric Real-time Industrial Workflow</h3>
+  <div class="project-body">
+    <div class="project-media">
+      <img src="cognito.png"/>
+    </div>
+    <div class="project-details">
+      <p><a href="https://youtu.be/wqDNxhAKkNI">Video 1</a> | <a href="https://www.youtube.com/watch?v=XGRzjAFO5Qs">Video 2</a></p>
+      <p>Cognitive Learning, Monitoring and Assistance of Industrial Workflows Using Egocentric Sensor Networks. G Bleser, D Damen, A Behera, et al. PLOSONE, June 2015
       <a href="http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0127769">PDF</a>.</p>
-                
-    <p>Egocentric Real-time Workspace Monitoring using an RGB-D Camera. D Damen, A Gee, W Mayol-Cuevas, A Calway. Intelligent Robotics and Systems (IROS), Oct 2012.
+      <p>Egocentric Real-time Workspace Monitoring using an RGB-D Camera. D Damen, A Gee, W Mayol-Cuevas, A Calway. Intelligent Robotics and Systems (IROS), Oct 2012.
       <a href="Egocentric_IROS2012.pdf">PDF</a> | <a href="https://www.youtube.com/watch?v=XGRzjAFO5Qs">Video</a>.
     </p>
+    </div>
+  </div>
+</article>
 
-    <h3>Online Quality Assessment for Human Motion</h3>
-    <img src="Quality.png" />
-
-    <p>Online quality assessment of human movement from skeleton data. A Paiement, L Tao, S Hannuna, M Camplani, D Damen and M Mirmehdi. British Machine Vision Conference (BMVC), Sep 2014.
+<article class="project-card">
+  <h3 class="project-title">Online Quality Assessment for Human Motion</h3>
+  <div class="project-body">
+    <div class="project-media">
+      <img src="Quality.png"/>
+    </div>
+    <div class="project-details">
+      <p>Online quality assessment of human movement from skeleton data. A Paiement, L Tao, S Hannuna, M Camplani, D Damen and M Mirmehdi. British Machine Vision Conference (BMVC), Sep 2014.
       <a href="Sphere/bmvc14.pdf">PDF</a> | <a href="http://data.bris.ac.uk/data/dataset/bgresiy3olk41nilo7k6xpkqf">Dataset</a>.</p>
+    </div>
+  </div>
+</article>
 
-    <h3><a href="./Bicycles/bikes2.htm">The Bicycle Problem</a></h3>
-    <img src="bikes2.jpg" />
-    <p>Explaining Activities as Consistent Groups of Events - A Bayesian Framework using Attribute Multiset Grammars. D Damen and D Hogg International Journal of Computer Vision (IJCV), 2012. <a href="https://doi.org/10.1007/s11263-011-0497-0">PDF</a>.</p>
-    <p>Recognizing Linked Events: Searching the Space of Feasible Explanations. D Damen and D Hogg. Computer Vision and Pattern Recognition (CVPR), Miami, Florida, June 2009.
+<article class="project-card">
+  <h3 class="project-title"><a href="./Bicycles/bikes2.htm">The Bicycle Problem</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <img src="bikes2.jpg"/>
+    </div>
+    <div class="project-details">
+      <p>Explaining Activities as Consistent Groups of Events - A Bayesian Framework using Attribute Multiset Grammars. D Damen and D Hogg International Journal of Computer Vision (IJCV), 2012. <a href="https://doi.org/10.1007/s11263-011-0497-0">PDF</a>.</p>
+      <p>Recognizing Linked Events: Searching the Space of Feasible Explanations. D Damen and D Hogg. Computer Vision and Pattern Recognition (CVPR), Miami, Florida, June 2009.
       <a href="CVPR09.pdf">PDF</a> |
       <a href="CVPR09_poster.jpg">Poster</a>
     </p>
-    
-    <h3><a href="./BaggageDetection/baggage.htm">Detecting Carried Objects from Walking Pedestrians</a></h3>
-    <img src="bags2.jpg" />
-    
-    <p><a href="https://www.youtube.com/watch?v=ZFPhr7mx4Mw">Video</a> |
+    </div>
+  </div>
+</article>
+
+<article class="project-card">
+  <h3 class="project-title"><a href="./BaggageDetection/baggage.htm">Detecting Carried Objects from Walking Pedestrians</a></h3>
+  <div class="project-body">
+    <div class="project-media">
+      <img src="bags2.jpg"/>
+    </div>
+    <div class="project-details">
+      <p><a href="https://www.youtube.com/watch?v=ZFPhr7mx4Mw">Video</a> |
       <a href="./BaggageDetection/LeedsBaggageDetector.zip">Code</a>
     </p>
-
-    <p>Detecting Carried Objects from Sequences of Walking Pedestrians. D Damen and D Hogg. Pattern Analysis and Machine Intelligence (PAMI), 2012.
+      <p>Detecting Carried Objects from Sequences of Walking Pedestrians. D Damen and D Hogg. Pattern Analysis and Machine Intelligence (PAMI), 2012.
       <a href="http://dx.doi.org/10.1109/TPAMI.2011.205">PDF</a>.</p>
-
-    <p>Detecting Carried Objects in Short Video Sequences. D Damen and D Hogg. European Conference on Computer Vision (ECCV), Marseille, France, Oct 2008
+      <p>Detecting Carried Objects in Short Video Sequences. D Damen and D Hogg. European Conference on Computer Vision (ECCV), Marseille, France, Oct 2008
       <a href="DamenHoggECCV2008.pdf">PDF</a> |
       <a href="./BaggageDetection/ECCV08P.gif">Poster</a>
     </p>
-      
-         <h2>Research Group Members</h2>
+    </div>
+  </div>
+</article>
+      </template>
+
+      <div id="older-projects" class="projects-list" hidden></div>
+
+      <div class="expand-wrap">
+        <button type="button" id="toggle-older-projects" class="expand-btn" aria-expanded="false" aria-controls="older-projects">Show earlier projects (2008&ndash;2019, 21 projects)</button>
+      </div>
+      <noscript>
+        <p>JavaScript is disabled. Earlier projects (2008&ndash;2019) can also be browsed on the <a href="publications.html">Publications</a> page.</p>
+      </noscript>
+    </section>
+
+    <section class="group-section">
+      <h2>Research Group Members</h2>
     <ul>
       <li><a href="https://jacobchalk.github.io/">Jacob Chalk</a>, PhD student 2021-2025, postdoc 2025-</li>
       <li><a href="https://ahmaddarkhalil.github.io">Ahmad Darkhalil</a>, PhD student 2021-2026, postdoc 2026-</li>
@@ -1136,18 +1547,34 @@ D Zoran, V Patraucean, J Carreira, <u>D Damen</u>, A Zisserman (2025). Learning 
         <li><a href="http://people.cs.bris.ac.uk/~hannuna/">Sion Hannuna</a>, postdoc (SPHERE project), 2013-2017</li>
         <li>Lili Tao, postdoc (SPHERE project), 2013-2017</li>
         <li><a href="https://adelinepaiement.github.io/">Adeline Paiement</a>, postdoc (SPHERE project), 2013-2016</li>
-   </ul>    
+   </ul>
+    </section>
+  </div>
 
-
-    
-    <script>
-      $(function() {
-	  var olderNews = $("#olderNews");
-	  olderNews.hide();
-	  $("#showOlderNews").click(function() {
-	      olderNews.show(1000);
-	  });
+  <script>
+    (function () {
+      var btn = document.getElementById('toggle-older-projects');
+      var container = document.getElementById('older-projects');
+      var tpl = document.getElementById('older-projects-template');
+      if (!btn || !container || !tpl) return;
+      var loaded = false;
+      btn.addEventListener('click', function () {
+        if (!loaded) {
+          container.appendChild(tpl.content.cloneNode(true));
+          loaded = true;
+        }
+        var isHidden = container.hasAttribute('hidden');
+        if (isHidden) {
+          container.removeAttribute('hidden');
+          btn.setAttribute('aria-expanded', 'true');
+          btn.textContent = 'Hide earlier projects';
+        } else {
+          container.setAttribute('hidden', '');
+          btn.setAttribute('aria-expanded', 'false');
+          btn.textContent = 'Show earlier projects (2008\u20132019, 21 projects)';
+        }
       });
-    </script>
-  </body>
+    })();
+  </script>
+</body>
 </html>
